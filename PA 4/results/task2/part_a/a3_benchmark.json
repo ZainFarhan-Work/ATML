@@ -1,0 +1,2170 @@
+{
+  "env": {
+    "python": "3.14.10",
+    "torch": "2.14.0+cu130",
+    "transformers": "4.57.1",
+    "cuda": "13.0",
+    "platform": "Linux-7.3.5-2-cachyos-x86_64-with-glibc2.44",
+    "huggingface_hub": "0.36.2",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device_total_mem_gb": 5.69
+  },
+  "default_backend": {
+    "float16_256": "flash",
+    "float16_512": "flash",
+    "float16_1024": "flash",
+    "float16_2048": "flash",
+    "float16_4096": "flash",
+    "float16_8192": "flash",
+    "float32_256": "efficient",
+    "float32_512": "efficient",
+    "float32_1024": "efficient",
+    "float32_2048": "efficient",
+    "float32_4096": "efficient",
+    "float32_8192": "efficient"
+  },
+  "records": [
+    {
+      "method": "dense",
+      "fwd_ms": 0.4921977999401861,
+      "fwd_std_ms": 0.01673566378427265,
+      "fwd_peak_alloc_mb": 10.080078125,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 2.3090861997843604,
+      "fwdbwd_std_ms": 0.08956114936898231,
+      "fwdbwd_peak_alloc_mb": 15.3388671875,
+      "fwdbwd_peak_reserved_mb": 48.0,
+      "out_err": {
+        "max_abs": 0.0017881393432617188,
+        "rel_l2": 0.0004190883773844689
+      },
+      "dq_err": {
+        "max_abs": 0.0015468597412109375,
+        "rel_l2": 0.000502859940752387
+      },
+      "dk_err": {
+        "max_abs": 0.0011594295501708984,
+        "rel_l2": 0.0004994100308977067
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.00046430903603322804
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 1.9140380003591417,
+      "fwd_std_ms": 0.01838564039823618,
+      "fwd_peak_alloc_mb": 2.41015625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 7.658677100334899,
+      "fwdbwd_std_ms": 0.13723068614077427,
+      "fwdbwd_peak_alloc_mb": 7.599609375,
+      "fwdbwd_peak_reserved_mb": 52.0,
+      "out_err": {
+        "max_abs": 0.0010552406311035156,
+        "rel_l2": 0.00036796886706724763
+      },
+      "dq_err": {
+        "max_abs": 0.0015468597412109375,
+        "rel_l2": 0.00047430358245037496
+      },
+      "dk_err": {
+        "max_abs": 0.001600027084350586,
+        "rel_l2": 0.0005028845625929534
+      },
+      "dv_err": {
+        "max_abs": 0.0018510818481445312,
+        "rel_l2": 0.00046578768524341285
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.05666470005962765,
+      "fwd_std_ms": 0.0027275102485956144,
+      "fwd_peak_alloc_mb": 0.2587890625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 0.9873359998891829,
+      "fwdbwd_std_ms": 0.10941485889955306,
+      "fwdbwd_peak_alloc_mb": 3.017578125,
+      "fwdbwd_peak_reserved_mb": 48.0,
+      "out_err": {
+        "max_abs": 0.0009598731994628906,
+        "rel_l2": 0.0002454814675729722
+      },
+      "dq_err": {
+        "max_abs": 0.001576542854309082,
+        "rel_l2": 0.0003809864283539355
+      },
+      "dk_err": {
+        "max_abs": 0.0017031431198120117,
+        "rel_l2": 0.0003750957257580012
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.00035231441142968833
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 0.07809039980202215,
+      "fwd_std_ms": 0.0037659261427479824,
+      "fwd_peak_alloc_mb": 0.2587890625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.0558200998275424,
+      "fwdbwd_std_ms": 0.07624719575034164,
+      "fwdbwd_peak_alloc_mb": 3.017578125,
+      "fwdbwd_peak_reserved_mb": 48.0,
+      "out_err": {
+        "max_abs": 0.0009598731994628906,
+        "rel_l2": 0.0002454814675729722
+      },
+      "dq_err": {
+        "max_abs": 0.001576542854309082,
+        "rel_l2": 0.0003809864283539355
+      },
+      "dk_err": {
+        "max_abs": 0.0017031431198120117,
+        "rel_l2": 0.0003750957257580012
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.00035231441142968833
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.1032285003020661,
+      "fwd_std_ms": 0.0058574305212997285,
+      "fwd_peak_alloc_mb": 0.2509765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.1765773999286466,
+      "fwdbwd_std_ms": 0.035970581033619456,
+      "fwdbwd_peak_alloc_mb": 2.76806640625,
+      "fwdbwd_peak_reserved_mb": 48.0,
+      "out_err": {
+        "max_abs": 0.0009598731994628906,
+        "rel_l2": 0.0002450777974445373
+      },
+      "dq_err": {
+        "max_abs": 0.001576542854309082,
+        "rel_l2": 0.0004393916460685432
+      },
+      "dk_err": {
+        "max_abs": 0.0017031431198120117,
+        "rel_l2": 0.0004280819557607174
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.00035261749872006476
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 0.4292006000468973,
+      "fwd_std_ms": 0.030957757769274466,
+      "fwd_peak_alloc_mb": 6.75244140625,
+      "fwd_peak_reserved_mb": 48.0,
+      "fwdbwd_ms": 2.0214710999425733,
+      "fwdbwd_std_ms": 0.09273992324131705,
+      "fwdbwd_peak_alloc_mb": 10.5009765625,
+      "fwdbwd_peak_reserved_mb": 50.0,
+      "out_err": {
+        "max_abs": 0.0009598731994628906,
+        "rel_l2": 0.00020008794672321528
+      },
+      "dq_err": {
+        "max_abs": 0.0010044574737548828,
+        "rel_l2": 0.0002964547311421484
+      },
+      "dk_err": {
+        "max_abs": 0.0011594295501708984,
+        "rel_l2": 0.0002962808939628303
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.0002924711734522134
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 0.07297370011656312,
+      "fwd_std_ms": 0.010764181506314852,
+      "fwd_peak_alloc_mb": 0.2509765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.0950383999443147,
+      "fwdbwd_std_ms": 0.07213698699666686,
+      "fwdbwd_peak_alloc_mb": 3.01806640625,
+      "fwdbwd_peak_reserved_mb": 46.0,
+      "out_err": {
+        "max_abs": 0.0009598731994628906,
+        "rel_l2": 0.00024507511989213526
+      },
+      "dq_err": {
+        "max_abs": 0.001576542854309082,
+        "rel_l2": 0.0003803107829298824
+      },
+      "dk_err": {
+        "max_abs": 0.0017031431198120117,
+        "rel_l2": 0.00037529473775066435
+      },
+      "dv_err": {
+        "max_abs": 0.002472400665283203,
+        "rel_l2": 0.0003521363250911236
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 1.5545274998657987,
+      "fwd_std_ms": 0.33469999732936984,
+      "fwd_peak_alloc_mb": 40.28515625,
+      "fwd_peak_reserved_mb": 90.0,
+      "fwdbwd_ms": 16.126025099765684,
+      "fwdbwd_std_ms": 0.0713644616059481,
+      "fwdbwd_peak_alloc_mb": 58.8017578125,
+      "fwdbwd_peak_reserved_mb": 112.0,
+      "out_err": {
+        "max_abs": 0.0014826059341430664,
+        "rel_l2": 0.000425685168011114
+      },
+      "dq_err": {
+        "max_abs": 0.0013893842697143555,
+        "rel_l2": 0.0005233368719927967
+      },
+      "dk_err": {
+        "max_abs": 0.0015169382095336914,
+        "rel_l2": 0.0005253399140201509
+      },
+      "dv_err": {
+        "max_abs": 0.0020890235900878906,
+        "rel_l2": 0.00048182380851358175
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 5.478872300227522,
+      "fwd_std_ms": 0.028602179850615177,
+      "fwd_peak_alloc_mb": 2.66015625,
+      "fwd_peak_reserved_mb": 52.0,
+      "fwdbwd_ms": 20.736822099570418,
+      "fwdbwd_std_ms": 0.3420506522688779,
+      "fwdbwd_peak_alloc_mb": 20.26953125,
+      "fwdbwd_peak_reserved_mb": 68.0,
+      "out_err": {
+        "max_abs": 0.0012222528457641602,
+        "rel_l2": 0.00037698529195040464
+      },
+      "dq_err": {
+        "max_abs": 0.0011647939682006836,
+        "rel_l2": 0.0005130810895934701
+      },
+      "dk_err": {
+        "max_abs": 0.002087235450744629,
+        "rel_l2": 0.0005502435960806906
+      },
+      "dv_err": {
+        "max_abs": 0.002966642379760742,
+        "rel_l2": 0.0005048494786024094
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.0756318002459011,
+      "fwd_std_ms": 0.0019274219244649303,
+      "fwd_peak_alloc_mb": 0.5166015625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 1.0018383996794,
+      "fwdbwd_std_ms": 0.11016674161135065,
+      "fwdbwd_peak_alloc_mb": 6.033203125,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 0.0008816719055175781,
+        "rel_l2": 0.00024393423518631607
+      },
+      "dq_err": {
+        "max_abs": 0.0013252496719360352,
+        "rel_l2": 0.0003862731100525707
+      },
+      "dk_err": {
+        "max_abs": 0.001369476318359375,
+        "rel_l2": 0.0003859531716443598
+      },
+      "dv_err": {
+        "max_abs": 0.0017175674438476562,
+        "rel_l2": 0.00035426756949163973
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 0.09362209984828951,
+      "fwd_std_ms": 0.0060125864110070985,
+      "fwd_peak_alloc_mb": 0.5166015625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 1.0177766002016142,
+      "fwdbwd_std_ms": 0.10644396336317713,
+      "fwdbwd_peak_alloc_mb": 6.033203125,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 0.0008816719055175781,
+        "rel_l2": 0.00024393423518631607
+      },
+      "dq_err": {
+        "max_abs": 0.0013252496719360352,
+        "rel_l2": 0.0003862731682602316
+      },
+      "dk_err": {
+        "max_abs": 0.001369476318359375,
+        "rel_l2": 0.0003859531716443598
+      },
+      "dv_err": {
+        "max_abs": 0.0017175674438476562,
+        "rel_l2": 0.00035426756949163973
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.11114600019936915,
+      "fwd_std_ms": 0.003615717686990945,
+      "fwd_peak_alloc_mb": 0.5009765625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 1.1091750995547045,
+      "fwdbwd_std_ms": 0.056754699197943625,
+      "fwdbwd_peak_alloc_mb": 5.5341796875,
+      "fwdbwd_peak_reserved_mb": 52.0,
+      "out_err": {
+        "max_abs": 0.0008816719055175781,
+        "rel_l2": 0.0002432549954392016
+      },
+      "dq_err": {
+        "max_abs": 0.0012642145156860352,
+        "rel_l2": 0.0004311056400183588
+      },
+      "dk_err": {
+        "max_abs": 0.0015375614166259766,
+        "rel_l2": 0.0004244603915140033
+      },
+      "dv_err": {
+        "max_abs": 0.0017175674438476562,
+        "rel_l2": 0.0003542794147506356
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 0.5996228996082209,
+      "fwd_std_ms": 0.007728723423700302,
+      "fwd_peak_alloc_mb": 23.00439453125,
+      "fwd_peak_reserved_mb": 54.0,
+      "fwdbwd_ms": 2.0605772004273604,
+      "fwdbwd_std_ms": 0.019712897062635414,
+      "fwdbwd_peak_alloc_mb": 37.0009765625,
+      "fwdbwd_peak_reserved_mb": 76.0,
+      "out_err": {
+        "max_abs": 0.0008816719055175781,
+        "rel_l2": 0.00020005700935143977
+      },
+      "dq_err": {
+        "max_abs": 0.000813603401184082,
+        "rel_l2": 0.00029363768408074975
+      },
+      "dk_err": {
+        "max_abs": 0.0010707378387451172,
+        "rel_l2": 0.00029410302522592247
+      },
+      "dv_err": {
+        "max_abs": 0.0015048980712890625,
+        "rel_l2": 0.0002920369151979685
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 0.09135219988820609,
+      "fwd_std_ms": 0.004388323332880026,
+      "fwd_peak_alloc_mb": 0.5009765625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 1.1085237998486264,
+      "fwdbwd_std_ms": 0.12000315846847776,
+      "fwdbwd_peak_alloc_mb": 6.03369140625,
+      "fwdbwd_peak_reserved_mb": 52.0,
+      "out_err": {
+        "max_abs": 0.0008816719055175781,
+        "rel_l2": 0.00024325695994775742
+      },
+      "dq_err": {
+        "max_abs": 0.0013252496719360352,
+        "rel_l2": 0.00038643708103336394
+      },
+      "dk_err": {
+        "max_abs": 0.001369476318359375,
+        "rel_l2": 0.00038543264963664114
+      },
+      "dv_err": {
+        "max_abs": 0.0017175674438476562,
+        "rel_l2": 0.000354160787537694
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 4.198042100142629,
+      "fwd_std_ms": 0.03981272087016725,
+      "fwd_peak_alloc_mb": 161.0703125,
+      "fwd_peak_reserved_mb": 222.0,
+      "fwdbwd_ms": 12.449300799926277,
+      "fwdbwd_std_ms": 0.03785434523103343,
+      "fwdbwd_peak_alloc_mb": 230.1025390625,
+      "fwdbwd_peak_reserved_mb": 356.0,
+      "out_err": {
+        "max_abs": 0.0014657974243164062,
+        "rel_l2": 0.0004464225494302809
+      },
+      "dq_err": {
+        "max_abs": 0.0012555122375488281,
+        "rel_l2": 0.0005391492741182446
+      },
+      "dk_err": {
+        "max_abs": 0.001616835594177246,
+        "rel_l2": 0.0005438626976683736
+      },
+      "dv_err": {
+        "max_abs": 0.0025606155395507812,
+        "rel_l2": 0.0004961742670275271
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 17.217643100048008,
+      "fwd_std_ms": 0.10512712626608138,
+      "fwd_peak_alloc_mb": 3.28125,
+      "fwd_peak_reserved_mb": 48.0,
+      "fwdbwd_ms": 63.99735449995205,
+      "fwdbwd_std_ms": 0.15191770826118633,
+      "fwdbwd_peak_alloc_mb": 64.8203125,
+      "fwdbwd_peak_reserved_mb": 110.0,
+      "out_err": {
+        "max_abs": 0.0009862780570983887,
+        "rel_l2": 0.0003977361193392426
+      },
+      "dq_err": {
+        "max_abs": 0.0011262297630310059,
+        "rel_l2": 0.0005441804532893002
+      },
+      "dk_err": {
+        "max_abs": 0.0017676353454589844,
+        "rel_l2": 0.0005818844656459987
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.0005299909389577806
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.10431990049255546,
+      "fwd_std_ms": 0.0044150496174980135,
+      "fwd_peak_alloc_mb": 1.0322265625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.0075721997054643,
+      "fwdbwd_std_ms": 0.10769823756666176,
+      "fwdbwd_peak_alloc_mb": 12.064453125,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 0.0010495185852050781,
+        "rel_l2": 0.00025047463714145124
+      },
+      "dq_err": {
+        "max_abs": 0.0009307861328125,
+        "rel_l2": 0.0003722409892361611
+      },
+      "dk_err": {
+        "max_abs": 0.0015521049499511719,
+        "rel_l2": 0.00037036414141766727
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.00035933603066951036
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 0.1218786997924326,
+      "fwd_std_ms": 0.00517493307748546,
+      "fwd_peak_alloc_mb": 1.0322265625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.0723407998739276,
+      "fwdbwd_std_ms": 0.08055984879164213,
+      "fwdbwd_peak_alloc_mb": 12.064453125,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 0.0010495185852050781,
+        "rel_l2": 0.00025047463714145124
+      },
+      "dq_err": {
+        "max_abs": 0.0009307861328125,
+        "rel_l2": 0.00037224101833999157
+      },
+      "dk_err": {
+        "max_abs": 0.0015521049499511719,
+        "rel_l2": 0.00037036414141766727
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.00035933603066951036
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.15296829988074023,
+      "fwd_std_ms": 0.005179931368520107,
+      "fwd_peak_alloc_mb": 1.0009765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.1446489001173177,
+      "fwdbwd_std_ms": 0.04181409789644723,
+      "fwdbwd_peak_alloc_mb": 11.06640625,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 0.0010495185852050781,
+        "rel_l2": 0.00024994421983137727
+      },
+      "dq_err": {
+        "max_abs": 0.0013470053672790527,
+        "rel_l2": 0.00042297583422623575
+      },
+      "dk_err": {
+        "max_abs": 0.0015175342559814453,
+        "rel_l2": 0.0004192717606201768
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.00035922019742429256
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 2.4596806997578824,
+      "fwd_std_ms": 0.029974538456722474,
+      "fwd_peak_alloc_mb": 84.00830078125,
+      "fwd_peak_reserved_mb": 130.0,
+      "fwdbwd_ms": 5.116845399970771,
+      "fwdbwd_std_ms": 0.00625514868032292,
+      "fwdbwd_peak_alloc_mb": 138.0009765625,
+      "fwdbwd_peak_reserved_mb": 200.0,
+      "out_err": {
+        "max_abs": 0.0009276866912841797,
+        "rel_l2": 0.0002006786089623347
+      },
+      "dq_err": {
+        "max_abs": 0.0007148981094360352,
+        "rel_l2": 0.0002907955786213279
+      },
+      "dk_err": {
+        "max_abs": 0.0008256435394287109,
+        "rel_l2": 0.0002922072308138013
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.00029311698745004833
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 0.14461230002780212,
+      "fwd_std_ms": 0.005350944212045832,
+      "fwd_peak_alloc_mb": 1.0009765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.1044294999010162,
+      "fwdbwd_std_ms": 0.08988375603128428,
+      "fwdbwd_peak_alloc_mb": 12.06494140625,
+      "fwdbwd_peak_reserved_mb": 72.0,
+      "out_err": {
+        "max_abs": 0.0010495185852050781,
+        "rel_l2": 0.00024994160048663616
+      },
+      "dq_err": {
+        "max_abs": 0.0009307861328125,
+        "rel_l2": 0.0003721924149431288
+      },
+      "dk_err": {
+        "max_abs": 0.0015521049499511719,
+        "rel_l2": 0.0003702134999912232
+      },
+      "dv_err": {
+        "max_abs": 0.003051280975341797,
+        "rel_l2": 0.00035929205478169024
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 17.08163629991759,
+      "fwd_std_ms": 0.03162091354479463,
+      "fwd_peak_alloc_mb": 644.140625,
+      "fwd_peak_reserved_mb": 830.0,
+      "fwdbwd_ms": 50.227451600039785,
+      "fwdbwd_std_ms": 0.025847191971722253,
+      "fwdbwd_peak_alloc_mb": 910.2041015625,
+      "fwdbwd_peak_reserved_mb": 1342.0,
+      "out_err": {
+        "max_abs": 0.0013048648834228516,
+        "rel_l2": 0.0004656378587242216
+      },
+      "dq_err": {
+        "max_abs": 0.0016652345657348633,
+        "rel_l2": 0.0005596145638264716
+      },
+      "dk_err": {
+        "max_abs": 0.00177001953125,
+        "rel_l2": 0.0005614397814497352
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.0005077297682873905
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 59.76183919974574,
+      "fwd_std_ms": 0.17908599404617925,
+      "fwd_peak_alloc_mb": 5.28125,
+      "fwd_peak_reserved_mb": 194.0,
+      "fwdbwd_ms": 213.05180120016303,
+      "fwdbwd_std_ms": 20.47776070223472,
+      "fwdbwd_peak_alloc_mb": 226.765625,
+      "fwdbwd_peak_reserved_mb": 402.0,
+      "out_err": {
+        "max_abs": 0.0009781122207641602,
+        "rel_l2": 0.00041885868995450437
+      },
+      "dq_err": {
+        "max_abs": 0.0024372339248657227,
+        "rel_l2": 0.0005916267982684076
+      },
+      "dk_err": {
+        "max_abs": 0.0019530057907104492,
+        "rel_l2": 0.0006226670811884105
+      },
+      "dv_err": {
+        "max_abs": 0.0036096572875976562,
+        "rel_l2": 0.0005701678455807269
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.6282293999902322,
+      "fwd_std_ms": 0.014835639257603053,
+      "fwd_peak_alloc_mb": 2.0634765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 2.3939680995681556,
+      "fwdbwd_std_ms": 0.017983103940255315,
+      "fwdbwd_peak_alloc_mb": 24.126953125,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 0.0009465217590332031,
+        "rel_l2": 0.00025548902340233326
+      },
+      "dq_err": {
+        "max_abs": 0.0014720931649208069,
+        "rel_l2": 0.0003785230219364166
+      },
+      "dk_err": {
+        "max_abs": 0.002045929431915283,
+        "rel_l2": 0.0003704406844917685
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.00035432970616966486
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 0.6325393002043711,
+      "fwd_std_ms": 0.02309437123639254,
+      "fwd_peak_alloc_mb": 2.0634765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 2.4092768999253167,
+      "fwdbwd_std_ms": 0.02659179773439712,
+      "fwdbwd_peak_alloc_mb": 24.126953125,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 0.0009465217590332031,
+        "rel_l2": 0.00025548902340233326
+      },
+      "dq_err": {
+        "max_abs": 0.0014720931649208069,
+        "rel_l2": 0.0003785204899031669
+      },
+      "dk_err": {
+        "max_abs": 0.002045929431915283,
+        "rel_l2": 0.0003704406844917685
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.00035432970616966486
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.7624055002452224,
+      "fwd_std_ms": 0.023134657590101252,
+      "fwd_peak_alloc_mb": 2.0009765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 2.7008860000933055,
+      "fwdbwd_std_ms": 0.4598579513331509,
+      "fwdbwd_peak_alloc_mb": 22.130859375,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 0.0009465217590332031,
+        "rel_l2": 0.0002546781033743173
+      },
+      "dq_err": {
+        "max_abs": 0.0014415755867958069,
+        "rel_l2": 0.0004315950791351497
+      },
+      "dk_err": {
+        "max_abs": 0.002045929431915283,
+        "rel_l2": 0.0004222883144393563
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.00035422915243543684
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 10.912956300489896,
+      "fwd_std_ms": 0.013554435989514814,
+      "fwd_peak_alloc_mb": 320.01611328125,
+      "fwd_peak_reserved_mb": 446.0,
+      "fwdbwd_ms": 19.42126300000382,
+      "fwdbwd_std_ms": 0.018514297115429935,
+      "fwdbwd_peak_alloc_mb": 532.0009765625,
+      "fwdbwd_peak_reserved_mb": 702.0,
+      "out_err": {
+        "max_abs": 0.0009465217590332031,
+        "rel_l2": 0.00020169687923043966
+      },
+      "dq_err": {
+        "max_abs": 0.0007628202438354492,
+        "rel_l2": 0.00029110931791365147
+      },
+      "dk_err": {
+        "max_abs": 0.0013055801391601562,
+        "rel_l2": 0.0002884940477088094
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.0002931586350314319
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 0.33281770010944456,
+      "fwd_std_ms": 0.005451419410589363,
+      "fwd_peak_alloc_mb": 2.0009765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 1.5256028000294464,
+      "fwdbwd_std_ms": 0.05846107249164066,
+      "fwdbwd_peak_alloc_mb": 24.12744140625,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 0.0009465217590332031,
+        "rel_l2": 0.00025467522209510207
+      },
+      "dq_err": {
+        "max_abs": 0.0014720931649208069,
+        "rel_l2": 0.0003784542786888778
+      },
+      "dk_err": {
+        "max_abs": 0.002045929431915283,
+        "rel_l2": 0.0003704827686306089
+      },
+      "dv_err": {
+        "max_abs": 0.0027294158935546875,
+        "rel_l2": 0.00035406628740020096
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 69.17655979996198,
+      "fwd_std_ms": 0.08983015644443698,
+      "fwd_peak_alloc_mb": 2576.28125,
+      "fwd_peak_reserved_mb": 3154.0,
+      "fwdbwd_ms": 201.36843149994093,
+      "fwdbwd_std_ms": 0.15759406969568937,
+      "fwdbwd_peak_alloc_mb": 3620.4072265625,
+      "fwdbwd_peak_reserved_mb": 5202.0,
+      "out_err": {
+        "max_abs": 0.001428842544555664,
+        "rel_l2": 0.0004747648781631142
+      },
+      "dq_err": {
+        "max_abs": 0.0013196468353271484,
+        "rel_l2": 0.0005714045837521553
+      },
+      "dk_err": {
+        "max_abs": 0.0014580488204956055,
+        "rel_l2": 0.0005707928794436157
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.0005194323603063822
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 220.5847117003941,
+      "fwd_std_ms": 0.4294750988159322,
+      "fwd_peak_alloc_mb": 9.28125,
+      "fwd_peak_reserved_mb": 600.0,
+      "fwdbwd_ms": 441.56583700005285,
+      "fwdbwd_std_ms": 21.73896422752692,
+      "fwdbwd_peak_alloc_mb": 842.03125,
+      "fwdbwd_peak_reserved_mb": 1408.0,
+      "out_err": {
+        "max_abs": 0.0011658668518066406,
+        "rel_l2": 0.0004265872994437814
+      },
+      "dq_err": {
+        "max_abs": 0.0016922950744628906,
+        "rel_l2": 0.0006493116379715502
+      },
+      "dk_err": {
+        "max_abs": 0.002199411392211914,
+        "rel_l2": 0.0006778129609301686
+      },
+      "dv_err": {
+        "max_abs": 0.002833843231201172,
+        "rel_l2": 0.0006113264826126397
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 1.154488900283468,
+      "fwd_std_ms": 0.0213796915479756,
+      "fwd_peak_alloc_mb": 4.1259765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 4.267703199911921,
+      "fwdbwd_std_ms": 0.022348657289005522,
+      "fwdbwd_peak_alloc_mb": 48.251953125,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 0.0009453296661376953,
+        "rel_l2": 0.00025643696426413953
+      },
+      "dq_err": {
+        "max_abs": 0.0009985864162445068,
+        "rel_l2": 0.00037095751031301916
+      },
+      "dk_err": {
+        "max_abs": 0.0015184879302978516,
+        "rel_l2": 0.0003665284311864525
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.00035709893563762307
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 0.8229588996982784,
+      "fwd_std_ms": 0.010300787276026041,
+      "fwd_peak_alloc_mb": 4.1259765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 3.10425049992773,
+      "fwdbwd_std_ms": 0.01769037370803888,
+      "fwdbwd_peak_alloc_mb": 48.251953125,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 0.0009453296661376953,
+        "rel_l2": 0.00025643696426413953
+      },
+      "dq_err": {
+        "max_abs": 0.0009985864162445068,
+        "rel_l2": 0.00037095832522027194
+      },
+      "dk_err": {
+        "max_abs": 0.0015184879302978516,
+        "rel_l2": 0.0003665284311864525
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.00035709893563762307
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.9663869001087733,
+      "fwd_std_ms": 0.014435890520295674,
+      "fwd_peak_alloc_mb": 4.0009765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 4.7815128997172,
+      "fwdbwd_std_ms": 0.022851393586082513,
+      "fwdbwd_peak_alloc_mb": 44.259765625,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 0.0009453296661376953,
+        "rel_l2": 0.00025578687200322747
+      },
+      "dq_err": {
+        "max_abs": 0.00189208984375,
+        "rel_l2": 0.00043160037603229284
+      },
+      "dk_err": {
+        "max_abs": 0.002199411392211914,
+        "rel_l2": 0.0004256602260284126
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.0003573954163584858
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 39.088435400299204,
+      "fwd_std_ms": 0.04203509987576329,
+      "fwd_peak_alloc_mb": 1248.03173828125,
+      "fwd_peak_reserved_mb": 1618.0,
+      "fwdbwd_ms": 72.87677129988879,
+      "fwdbwd_std_ms": 0.08511120608919756,
+      "fwdbwd_peak_alloc_mb": 2088.0009765625,
+      "fwdbwd_peak_reserved_mb": 2642.0,
+      "out_err": {
+        "max_abs": 0.0009453296661376953,
+        "rel_l2": 0.00020205900364089757
+      },
+      "dq_err": {
+        "max_abs": 0.0009729862213134766,
+        "rel_l2": 0.00029202114092186093
+      },
+      "dk_err": {
+        "max_abs": 0.0011553764343261719,
+        "rel_l2": 0.0002932729839812964
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.0002946610620710999
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 0.9428466999452212,
+      "fwd_std_ms": 0.0034852967888121277,
+      "fwd_peak_alloc_mb": 4.0009765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 3.6408795000170358,
+      "fwdbwd_std_ms": 0.0075869009549715686,
+      "fwdbwd_peak_alloc_mb": 48.25244140625,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 0.0009453296661376953,
+        "rel_l2": 0.0002557910920586437
+      },
+      "dq_err": {
+        "max_abs": 0.0009985864162445068,
+        "rel_l2": 0.00037085224175825715
+      },
+      "dk_err": {
+        "max_abs": 0.0015184879302978516,
+        "rel_l2": 0.0003665318654384464
+      },
+      "dv_err": {
+        "max_abs": 0.002159595489501953,
+        "rel_l2": 0.00035737722646445036
+      },
+      "status": "ok",
+      "dtype": "float16",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "status": "OOM",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 489.10301750020153,
+      "fwd_std_ms": 2.387225197536538,
+      "fwd_peak_alloc_mb": 17.28125,
+      "fwd_peak_reserved_mb": 88.0,
+      "fwdbwd_ms": 1722.6558079000824,
+      "fwdbwd_std_ms": 26.568016698675475,
+      "fwdbwd_peak_alloc_mb": 3238.0625,
+      "fwdbwd_peak_reserved_mb": 3332.0,
+      "status": "ok",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 2.916456300044956,
+      "fwd_std_ms": 0.024857885799144462,
+      "fwd_peak_alloc_mb": 8.2509765625,
+      "fwd_peak_reserved_mb": 78.0,
+      "fwdbwd_ms": 11.430140100310382,
+      "fwdbwd_std_ms": 0.02567930247117792,
+      "fwdbwd_peak_alloc_mb": 96.501953125,
+      "fwdbwd_peak_reserved_mb": 186.0,
+      "status": "ok",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_flash",
+      "fwd_ms": 2.9559024997070082,
+      "fwd_std_ms": 0.03343550798370279,
+      "fwd_peak_alloc_mb": 8.2509765625,
+      "fwd_peak_reserved_mb": 78.0,
+      "fwdbwd_ms": 11.462198499975784,
+      "fwdbwd_std_ms": 0.02174043931620731,
+      "fwdbwd_peak_alloc_mb": 96.501953125,
+      "fwdbwd_peak_reserved_mb": 186.0,
+      "status": "ok",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 3.464473900385201,
+      "fwd_std_ms": 0.016159979457112533,
+      "fwd_peak_alloc_mb": 8.0009765625,
+      "fwd_peak_reserved_mb": 78.0,
+      "fwdbwd_ms": 17.763470000318193,
+      "fwdbwd_std_ms": 0.032962772611694696,
+      "fwdbwd_peak_alloc_mb": 88.517578125,
+      "fwdbwd_peak_reserved_mb": 168.0,
+      "status": "ok",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 155.93084699976316,
+      "fwd_std_ms": 0.19206201911502715,
+      "fwd_peak_alloc_mb": 4928.06298828125,
+      "fwd_peak_reserved_mb": 5134.0,
+      "status": "OOM",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "fwd_ms": 3.2686110002032365,
+      "fwd_std_ms": 0.005296057061808986,
+      "fwd_peak_alloc_mb": 8.0009765625,
+      "fwd_peak_reserved_mb": 78.0,
+      "fwdbwd_ms": 13.193633000082627,
+      "fwdbwd_std_ms": 0.005924262166201523,
+      "fwdbwd_peak_alloc_mb": 96.50244140625,
+      "fwdbwd_peak_reserved_mb": 184.0,
+      "status": "ok",
+      "dtype": "float16",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 0.26698000056057936,
+      "fwd_std_ms": 0.004274434330202293,
+      "fwd_peak_alloc_mb": 10.080078125,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 1.2986437001018203,
+      "fwdbwd_std_ms": 0.03911123405227625,
+      "fwdbwd_peak_alloc_mb": 16.5888671875,
+      "fwdbwd_peak_reserved_mb": 50.0,
+      "out_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dq_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dk_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dv_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 1.0202862997175544,
+      "fwd_std_ms": 0.006992350419953124,
+      "fwd_peak_alloc_mb": 2.53515625,
+      "fwd_peak_reserved_mb": 48.0,
+      "fwdbwd_ms": 3.4391660999972373,
+      "fwdbwd_std_ms": 0.04169191077855752,
+      "fwdbwd_peak_alloc_mb": 8.349609375,
+      "fwdbwd_peak_reserved_mb": 54.0,
+      "out_err": {
+        "max_abs": 5.960464477539062e-07,
+        "rel_l2": 1.875456661082353e-07
+      },
+      "dq_err": {
+        "max_abs": 7.748603820800781e-07,
+        "rel_l2": 3.324919646274793e-07
+      },
+      "dk_err": {
+        "max_abs": 1.6689300537109375e-06,
+        "rel_l2": 4.3024567730753915e-07
+      },
+      "dv_err": {
+        "max_abs": 1.9073486328125e-06,
+        "rel_l2": 2.910455521032418e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.08125700005621184,
+      "fwd_std_ms": 0.003414469864275265,
+      "fwd_peak_alloc_mb": 0.5009765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 0.7611377002831432,
+      "fwdbwd_std_ms": 0.08736590755211147,
+      "fwdbwd_peak_alloc_mb": 5.025390625,
+      "fwdbwd_peak_reserved_mb": 50.0,
+      "out_err": {
+        "max_abs": 1.5497207641601562e-06,
+        "rel_l2": 5.772035365225747e-07
+      },
+      "dq_err": {
+        "max_abs": 2.246350049972534e-06,
+        "rel_l2": 9.184433338305098e-07
+      },
+      "dk_err": {
+        "max_abs": 4.172325134277344e-06,
+        "rel_l2": 1.033291141538939e-06
+      },
+      "dv_err": {
+        "max_abs": 4.5299530029296875e-06,
+        "rel_l2": 7.427244668178901e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.09756609997566557,
+      "fwd_std_ms": 0.004335185722653527,
+      "fwd_peak_alloc_mb": 0.5009765625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 0.652125400119985,
+      "fwdbwd_std_ms": 0.07052765382879148,
+      "fwdbwd_peak_alloc_mb": 5.025390625,
+      "fwdbwd_peak_reserved_mb": 50.0,
+      "out_err": {
+        "max_abs": 1.5497207641601562e-06,
+        "rel_l2": 5.772035365225747e-07
+      },
+      "dq_err": {
+        "max_abs": 2.246350049972534e-06,
+        "rel_l2": 9.184433338305098e-07
+      },
+      "dk_err": {
+        "max_abs": 4.172325134277344e-06,
+        "rel_l2": 1.033291141538939e-06
+      },
+      "dv_err": {
+        "max_abs": 4.5299530029296875e-06,
+        "rel_l2": 7.427244668178901e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 0.17232640020665713,
+      "fwd_std_ms": 0.00373195277375472,
+      "fwd_peak_alloc_mb": 5.25244140625,
+      "fwd_peak_reserved_mb": 46.0,
+      "fwdbwd_ms": 0.9231378002368729,
+      "fwdbwd_std_ms": 0.043943831144014976,
+      "fwdbwd_peak_alloc_mb": 11.5009765625,
+      "fwdbwd_peak_reserved_mb": 50.0,
+      "out_err": {
+        "max_abs": 4.76837158203125e-07,
+        "rel_l2": 1.7245359629214363e-07
+      },
+      "dq_err": {
+        "max_abs": 7.152557373046875e-07,
+        "rel_l2": 2.99036258866181e-07
+      },
+      "dk_err": {
+        "max_abs": 2.0265579223632812e-06,
+        "rel_l2": 5.182535005587852e-07
+      },
+      "dv_err": {
+        "max_abs": 9.5367431640625e-07,
+        "rel_l2": 2.0747916096297558e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 256,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 0.4973565002728719,
+      "fwd_std_ms": 0.0024997024223641466,
+      "fwd_peak_alloc_mb": 40.28515625,
+      "fwd_peak_reserved_mb": 90.0,
+      "fwdbwd_ms": 2.017497899760201,
+      "fwdbwd_std_ms": 0.011522716649915579,
+      "fwdbwd_peak_alloc_mb": 61.3017578125,
+      "fwdbwd_peak_reserved_mb": 118.0,
+      "out_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dq_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dk_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dv_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 2.8696204997686436,
+      "fwd_std_ms": 0.027119150940947384,
+      "fwd_peak_alloc_mb": 3.28125,
+      "fwd_peak_reserved_mb": 54.0,
+      "fwdbwd_ms": 9.059377699850302,
+      "fwdbwd_std_ms": 0.0476344902265059,
+      "fwdbwd_peak_alloc_mb": 21.486328125,
+      "fwdbwd_peak_reserved_mb": 72.0,
+      "out_err": {
+        "max_abs": 5.066394805908203e-07,
+        "rel_l2": 2.2550113953911932e-07
+      },
+      "dq_err": {
+        "max_abs": 9.5367431640625e-07,
+        "rel_l2": 3.7760699456157454e-07
+      },
+      "dk_err": {
+        "max_abs": 2.384185791015625e-06,
+        "rel_l2": 5.795582751488837e-07
+      },
+      "dv_err": {
+        "max_abs": 4.76837158203125e-06,
+        "rel_l2": 4.862088189838687e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.1555335000375635,
+      "fwd_std_ms": 0.006052669572075477,
+      "fwd_peak_alloc_mb": 1.0009765625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 0.733320399740478,
+      "fwdbwd_std_ms": 0.06414480209019463,
+      "fwdbwd_peak_alloc_mb": 10.048828125,
+      "fwdbwd_peak_reserved_mb": 60.0,
+      "out_err": {
+        "max_abs": 1.4901161193847656e-06,
+        "rel_l2": 6.181619482958922e-07
+      },
+      "dq_err": {
+        "max_abs": 2.5033950805664062e-06,
+        "rel_l2": 9.752351388669922e-07
+      },
+      "dk_err": {
+        "max_abs": 4.76837158203125e-06,
+        "rel_l2": 1.1187810287083266e-06
+      },
+      "dv_err": {
+        "max_abs": 4.76837158203125e-06,
+        "rel_l2": 8.718743629287928e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.1655959998970502,
+      "fwd_std_ms": 0.0069412757311497425,
+      "fwd_peak_alloc_mb": 1.0009765625,
+      "fwd_peak_reserved_mb": 50.0,
+      "fwdbwd_ms": 0.7685024002057617,
+      "fwdbwd_std_ms": 0.03370339068106647,
+      "fwdbwd_peak_alloc_mb": 10.048828125,
+      "fwdbwd_peak_reserved_mb": 60.0,
+      "out_err": {
+        "max_abs": 1.4901161193847656e-06,
+        "rel_l2": 6.181619482958922e-07
+      },
+      "dq_err": {
+        "max_abs": 2.5033950805664062e-06,
+        "rel_l2": 9.752351388669922e-07
+      },
+      "dk_err": {
+        "max_abs": 4.76837158203125e-06,
+        "rel_l2": 1.1187810287083266e-06
+      },
+      "dv_err": {
+        "max_abs": 4.76837158203125e-06,
+        "rel_l2": 8.718743629287928e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 0.335892499970214,
+      "fwd_std_ms": 0.0039322217812144955,
+      "fwd_peak_alloc_mb": 20.00439453125,
+      "fwd_peak_reserved_mb": 52.0,
+      "fwdbwd_ms": 1.0081186999741476,
+      "fwdbwd_std_ms": 0.03562476769456737,
+      "fwdbwd_peak_alloc_mb": 39.0009765625,
+      "fwdbwd_peak_reserved_mb": 78.0,
+      "out_err": {
+        "max_abs": 3.5762786865234375e-07,
+        "rel_l2": 1.81421299316753e-07
+      },
+      "dq_err": {
+        "max_abs": 5.960464477539062e-07,
+        "rel_l2": 3.577873997073766e-07
+      },
+      "dk_err": {
+        "max_abs": 4.0531158447265625e-06,
+        "rel_l2": 7.365352416854876e-07
+      },
+      "dv_err": {
+        "max_abs": 1.1920928955078125e-06,
+        "rel_l2": 2.2844719183012785e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 512,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 3.95184210028674,
+      "fwd_std_ms": 0.012424228825423442,
+      "fwd_peak_alloc_mb": 161.0703125,
+      "fwd_peak_reserved_mb": 236.0,
+      "fwdbwd_ms": 12.409771400416503,
+      "fwdbwd_std_ms": 0.01768545138324055,
+      "fwdbwd_peak_alloc_mb": 235.1025390625,
+      "fwdbwd_peak_reserved_mb": 364.0,
+      "out_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dq_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dk_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dv_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 9.066294500007643,
+      "fwd_std_ms": 0.04070203774676379,
+      "fwd_peak_alloc_mb": 5.28125,
+      "fwd_peak_reserved_mb": 78.0,
+      "fwdbwd_ms": 28.74339489990234,
+      "fwdbwd_std_ms": 0.157918377387391,
+      "fwdbwd_peak_alloc_mb": 63.537109375,
+      "fwdbwd_peak_reserved_mb": 124.0,
+      "out_err": {
+        "max_abs": 4.76837158203125e-07,
+        "rel_l2": 2.862376220491569e-07
+      },
+      "dq_err": {
+        "max_abs": 7.748603820800781e-07,
+        "rel_l2": 4.399113038289215e-07
+      },
+      "dk_err": {
+        "max_abs": 4.0531158447265625e-06,
+        "rel_l2": 7.86416421760805e-07
+      },
+      "dv_err": {
+        "max_abs": 1.1920928955078125e-05,
+        "rel_l2": 7.356377977885131e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 0.43050959957326995,
+      "fwd_std_ms": 0.017409493467207847,
+      "fwd_peak_alloc_mb": 2.0009765625,
+      "fwd_peak_reserved_mb": 74.0,
+      "fwdbwd_ms": 1.663404800092394,
+      "fwdbwd_std_ms": 0.01837353080888353,
+      "fwdbwd_peak_alloc_mb": 20.095703125,
+      "fwdbwd_peak_reserved_mb": 74.0,
+      "out_err": {
+        "max_abs": 1.430511474609375e-06,
+        "rel_l2": 6.85736893046851e-07
+      },
+      "dq_err": {
+        "max_abs": 2.384185791015625e-06,
+        "rel_l2": 1.0334069884265773e-06
+      },
+      "dk_err": {
+        "max_abs": 5.0067901611328125e-06,
+        "rel_l2": 1.2514020681919646e-06
+      },
+      "dv_err": {
+        "max_abs": 1.1444091796875e-05,
+        "rel_l2": 1.062135083884641e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 0.44127549990662374,
+      "fwd_std_ms": 0.011030042416896136,
+      "fwd_peak_alloc_mb": 2.0009765625,
+      "fwd_peak_reserved_mb": 74.0,
+      "fwdbwd_ms": 1.6705156000170973,
+      "fwdbwd_std_ms": 0.02172283768696184,
+      "fwdbwd_peak_alloc_mb": 20.095703125,
+      "fwdbwd_peak_reserved_mb": 74.0,
+      "out_err": {
+        "max_abs": 1.430511474609375e-06,
+        "rel_l2": 6.85736893046851e-07
+      },
+      "dq_err": {
+        "max_abs": 2.384185791015625e-06,
+        "rel_l2": 1.0333934596928884e-06
+      },
+      "dk_err": {
+        "max_abs": 5.0067901611328125e-06,
+        "rel_l2": 1.2514020681919646e-06
+      },
+      "dv_err": {
+        "max_abs": 1.1444091796875e-05,
+        "rel_l2": 1.062135083884641e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 1.9983742000476923,
+      "fwd_std_ms": 0.004638731948030548,
+      "fwd_peak_alloc_mb": 78.00830078125,
+      "fwd_peak_reserved_mb": 138.0,
+      "fwdbwd_ms": 4.453161899800762,
+      "fwdbwd_std_ms": 0.013088042411964424,
+      "fwdbwd_peak_alloc_mb": 142.0009765625,
+      "fwdbwd_peak_reserved_mb": 202.0,
+      "out_err": {
+        "max_abs": 5.364418029785156e-07,
+        "rel_l2": 2.0081355955881008e-07
+      },
+      "dq_err": {
+        "max_abs": 8.940696716308594e-07,
+        "rel_l2": 4.483947009248368e-07
+      },
+      "dk_err": {
+        "max_abs": 5.841255187988281e-06,
+        "rel_l2": 1.0316324505765806e-06
+      },
+      "dv_err": {
+        "max_abs": 1.430511474609375e-06,
+        "rel_l2": 2.659543838490208e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 1024,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 15.828193700508564,
+      "fwd_std_ms": 0.017471300819147315,
+      "fwd_peak_alloc_mb": 644.140625,
+      "fwd_peak_reserved_mb": 830.0,
+      "fwdbwd_ms": 48.91525940020074,
+      "fwdbwd_std_ms": 0.029796142953123318,
+      "fwdbwd_peak_alloc_mb": 920.2041015625,
+      "fwdbwd_peak_reserved_mb": 1342.0,
+      "out_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dq_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dk_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dv_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 31.166737300372915,
+      "fwd_std_ms": 0.07282007377372125,
+      "fwd_peak_alloc_mb": 9.28125,
+      "fwd_peak_reserved_mb": 196.0,
+      "fwdbwd_ms": 102.45583769974473,
+      "fwdbwd_std_ms": 0.14640394882810753,
+      "fwdbwd_peak_alloc_mb": 208.482421875,
+      "fwdbwd_peak_reserved_mb": 370.0,
+      "out_err": {
+        "max_abs": 7.152557373046875e-07,
+        "rel_l2": 3.58989723281411e-07
+      },
+      "dq_err": {
+        "max_abs": 1.2516975402832031e-06,
+        "rel_l2": 5.12290796450543e-07
+      },
+      "dk_err": {
+        "max_abs": 6.079673767089844e-06,
+        "rel_l2": 1.0821930800375412e-06
+      },
+      "dv_err": {
+        "max_abs": 1.239776611328125e-05,
+        "rel_l2": 1.0614346592774382e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 1.4330402998893987,
+      "fwd_std_ms": 0.025014066623321268,
+      "fwd_peak_alloc_mb": 4.0009765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 6.474961000094481,
+      "fwdbwd_std_ms": 0.03425011582803754,
+      "fwdbwd_peak_alloc_mb": 40.189453125,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 2.1457672119140625e-06,
+        "rel_l2": 7.49985929360264e-07
+      },
+      "dq_err": {
+        "max_abs": 3.0994415283203125e-06,
+        "rel_l2": 1.0961609859805321e-06
+      },
+      "dk_err": {
+        "max_abs": 5.4836273193359375e-06,
+        "rel_l2": 1.4699077155455598e-06
+      },
+      "dv_err": {
+        "max_abs": 1.3828277587890625e-05,
+        "rel_l2": 1.304849206462677e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 1.6494338000484277,
+      "fwd_std_ms": 0.01983835573531702,
+      "fwd_peak_alloc_mb": 4.0009765625,
+      "fwd_peak_reserved_mb": 190.0,
+      "fwdbwd_ms": 6.475875999967684,
+      "fwdbwd_std_ms": 0.03185777158148974,
+      "fwdbwd_peak_alloc_mb": 40.189453125,
+      "fwdbwd_peak_reserved_mb": 190.0,
+      "out_err": {
+        "max_abs": 2.1457672119140625e-06,
+        "rel_l2": 7.49985929360264e-07
+      },
+      "dq_err": {
+        "max_abs": 3.0994415283203125e-06,
+        "rel_l2": 1.0961662155750673e-06
+      },
+      "dk_err": {
+        "max_abs": 5.4836273193359375e-06,
+        "rel_l2": 1.4699077155455598e-06
+      },
+      "dv_err": {
+        "max_abs": 1.3828277587890625e-05,
+        "rel_l2": 1.304849206462677e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 8.63584449980408,
+      "fwd_std_ms": 0.009272935496380691,
+      "fwd_peak_alloc_mb": 308.01611328125,
+      "fwd_peak_reserved_mb": 446.0,
+      "fwdbwd_ms": 17.43621580008039,
+      "fwdbwd_std_ms": 0.05700886960266698,
+      "fwdbwd_peak_alloc_mb": 540.0009765625,
+      "fwdbwd_peak_reserved_mb": 702.0,
+      "out_err": {
+        "max_abs": 4.76837158203125e-07,
+        "rel_l2": 2.2465538052074407e-07
+      },
+      "dq_err": {
+        "max_abs": 1.3113021850585938e-06,
+        "rel_l2": 5.619661465061654e-07
+      },
+      "dk_err": {
+        "max_abs": 7.748603820800781e-06,
+        "rel_l2": 1.4537396282321424e-06
+      },
+      "dv_err": {
+        "max_abs": 1.1920928955078125e-06,
+        "rel_l2": 3.002953405939479e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 2048,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "fwd_ms": 63.88231309974799,
+      "fwd_std_ms": 0.07161290357991222,
+      "fwd_peak_alloc_mb": 2576.28125,
+      "fwd_peak_reserved_mb": 3154.0,
+      "fwdbwd_ms": 195.49486660034745,
+      "fwdbwd_std_ms": 0.10285957675974368,
+      "fwdbwd_peak_alloc_mb": 3640.4072265625,
+      "fwdbwd_peak_reserved_mb": 5202.0,
+      "out_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dq_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dk_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "dv_err": {
+        "max_abs": 0.0,
+        "rel_l2": 0.0
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 115.63851430055365,
+      "fwd_std_ms": 0.1926727083021646,
+      "fwd_peak_alloc_mb": 17.28125,
+      "fwd_peak_reserved_mb": 604.0,
+      "fwdbwd_ms": 402.8842997004176,
+      "fwdbwd_std_ms": 25.00334073489998,
+      "fwdbwd_peak_alloc_mb": 741.748046875,
+      "fwdbwd_peak_reserved_mb": 1280.0,
+      "out_err": {
+        "max_abs": 5.960464477539062e-07,
+        "rel_l2": 4.5881290589022683e-07
+      },
+      "dq_err": {
+        "max_abs": 7.748603820800781e-07,
+        "rel_l2": 6.240289280867728e-07
+      },
+      "dk_err": {
+        "max_abs": 1.2636184692382812e-05,
+        "rel_l2": 1.5089893850017688e-06
+      },
+      "dv_err": {
+        "max_abs": 1.5735626220703125e-05,
+        "rel_l2": 1.5065596699059824e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 5.126174000179162,
+      "fwd_std_ms": 0.04646493265944163,
+      "fwd_peak_alloc_mb": 8.0009765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 21.01162370054226,
+      "fwdbwd_std_ms": 0.0512102728912423,
+      "fwdbwd_peak_alloc_mb": 80.376953125,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 1.8477439880371094e-06,
+        "rel_l2": 8.213507953769295e-07
+      },
+      "dq_err": {
+        "max_abs": 3.4570693969726562e-06,
+        "rel_l2": 1.1635687542366213e-06
+      },
+      "dk_err": {
+        "max_abs": 1.3589859008789062e-05,
+        "rel_l2": 1.832597718021134e-06
+      },
+      "dv_err": {
+        "max_abs": 1.3828277587890625e-05,
+        "rel_l2": 1.7100627474064822e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 5.159042999912344,
+      "fwd_std_ms": 0.050989322609384144,
+      "fwd_peak_alloc_mb": 8.0009765625,
+      "fwd_peak_reserved_mb": 594.0,
+      "fwdbwd_ms": 21.047036499840033,
+      "fwdbwd_std_ms": 0.034473632713302185,
+      "fwdbwd_peak_alloc_mb": 80.376953125,
+      "fwdbwd_peak_reserved_mb": 594.0,
+      "out_err": {
+        "max_abs": 1.8477439880371094e-06,
+        "rel_l2": 8.213507953769295e-07
+      },
+      "dq_err": {
+        "max_abs": 3.4570693969726562e-06,
+        "rel_l2": 1.1635796681730426e-06
+      },
+      "dk_err": {
+        "max_abs": 1.3589859008789062e-05,
+        "rel_l2": 1.832597718021134e-06
+      },
+      "dv_err": {
+        "max_abs": 1.3828277587890625e-05,
+        "rel_l2": 1.7100627474064822e-06
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 34.15775340017717,
+      "fwd_std_ms": 0.03724942667083816,
+      "fwd_peak_alloc_mb": 1224.03173828125,
+      "fwd_peak_reserved_mb": 1618.0,
+      "fwdbwd_ms": 67.82647029940563,
+      "fwdbwd_std_ms": 0.04379038987902089,
+      "fwdbwd_peak_alloc_mb": 2104.0009765625,
+      "fwdbwd_peak_reserved_mb": 2642.0,
+      "out_err": {
+        "max_abs": 6.556510925292969e-07,
+        "rel_l2": 2.4756508310019854e-07
+      },
+      "dq_err": {
+        "max_abs": 8.940696716308594e-07,
+        "rel_l2": 7.339505145864678e-07
+      },
+      "dk_err": {
+        "max_abs": 1.3113021850585938e-05,
+        "rel_l2": 2.0847412542934762e-06
+      },
+      "dv_err": {
+        "max_abs": 1.0728836059570312e-06,
+        "rel_l2": 3.368370755651995e-07
+      },
+      "status": "ok",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 4096,
+      "reference": "dense_fp32"
+    },
+    {
+      "method": "dense",
+      "status": "OOM",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "tiled",
+      "fwd_ms": 442.197830799887,
+      "fwd_std_ms": 0.5877302386524066,
+      "fwd_peak_alloc_mb": 33.28125,
+      "fwd_peak_reserved_mb": 140.0,
+      "fwdbwd_ms": 2079.4211722995897,
+      "fwdbwd_std_ms": 24.261316116440437,
+      "fwdbwd_peak_alloc_mb": 2781.779296875,
+      "fwdbwd_peak_reserved_mb": 2920.0,
+      "status": "ok",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_default",
+      "fwd_ms": 19.50039330022264,
+      "fwd_std_ms": 0.0560844613355608,
+      "fwd_peak_alloc_mb": 16.0009765625,
+      "fwd_peak_reserved_mb": 122.0,
+      "fwdbwd_ms": 81.16341220029426,
+      "fwdbwd_std_ms": 0.07540873344376647,
+      "fwdbwd_peak_alloc_mb": 160.751953125,
+      "fwdbwd_peak_reserved_mb": 284.0,
+      "status": "ok",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_flash",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_efficient",
+      "fwd_ms": 19.542813800217118,
+      "fwd_std_ms": 0.06953003971942188,
+      "fwd_peak_alloc_mb": 16.0009765625,
+      "fwd_peak_reserved_mb": 122.0,
+      "fwdbwd_ms": 81.51391819992568,
+      "fwdbwd_std_ms": 0.06511280679541147,
+      "fwdbwd_peak_alloc_mb": 160.751953125,
+      "fwdbwd_peak_reserved_mb": 284.0,
+      "status": "ok",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_math",
+      "fwd_ms": 136.7527070999131,
+      "fwd_std_ms": 0.15674163508809674,
+      "fwd_peak_alloc_mb": 4880.06298828125,
+      "fwd_peak_reserved_mb": 5114.0,
+      "status": "OOM",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    },
+    {
+      "method": "sdpa_cudnn",
+      "status": "unsupported: No available kernel. Aborting execution.",
+      "dtype": "float32",
+      "L": 8192,
+      "reference": "none"
+    }
+  ],
+  "config": {
+    "B": 2,
+    "H": 4,
+    "dh": 64,
+    "lengths": [
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "dtypes": [
+      "float16",
+      "float32"
+    ],
+    "reps": 10,
+    "warmup": 3,
+    "ref_max_len": 4096,
+    "tiled": {
+      "block_q": 128,
+      "block_k": 128
+    },
+    "tile_sizes_check": [
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        64
+      ]
+    ]
+  }
+}

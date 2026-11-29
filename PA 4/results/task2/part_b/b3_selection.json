@@ -1,0 +1,9 @@
+{
+  "dev_mixed_acc": {
+    "1": 0.06298828125,
+    "2": 0.066650390625,
+    "3": 0.0625
+  },
+  "selected_n_local": 2,
+  "rule": "max final dev mixed-regime accuracy at K=16, seed 6304 only; test sets untouched"
+}

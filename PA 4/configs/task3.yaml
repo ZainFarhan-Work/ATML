@@ -1,0 +1,51 @@
+# Task 3 - draft distillation for exact speculative decoding. Fixed before any result is inspected.
+target_id: Qwen/Qwen2.5-1.5B-Instruct
+target_revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+draft_id: Qwen/Qwen2.5-0.5B-Instruct
+draft_revision: 7ae557604adf67be50417f59c2c2f167def9a775
+eos_ids: [151645, 151643]            # <|im_end|>, <|endoftext|>
+
+sampling: {temperature: 1.0, top_p: 1.0, top_k: 0, repetition_penalty: 1.0}   # explicit: Qwen's generation_config (rep. penalty 1.1, top_p .8, top_k 20) is NEVER used
+
+train:
+  seeds: [6304, 6305]
+  methods: [off_policy, on_policy]
+  quota_tokens: {math: 30000, short: 10000}
+  caps: {math: 192, short: 32}
+  update_tokens: 256
+  lr: 3.0e-4
+  weight_decay: 0.01
+  grad_clip: 1.0
+  lora: {r: 8, alpha: 16, dropout: 0.0, targets: [q_proj, k_proj, v_proj, o_proj]}
+  pool_responses_per_prompt: {math: 1, short: 4}      # frozen teacher-response collection (shared by both seeds)
+  pool_gen_batch: 16
+  n_math_train: 500
+  n_short_train: 300
+
+eval:
+  n_math_test: 60
+  n_short_test: 60                    # 30 familiar + 30 shifted templates
+  gammas: [2, 4]
+  reps: 2
+  speed_max_new: 64
+  diag64_n_math: 24                   # fixed-64-token, EOS-ignored timing diagnostic
+  answer_caps: {math: 512, short: 32}
+  standalone_reps: 2
+  bootstrap_resamples: 2000
+  rep_seed_base: 6304
+
+banks:
+  positions: [[1, 16, 8], [17, 32, 8], [33, 64, 16], [65, 192, 16]]   # (lo, hi, n) as in the staff script
+  max_new: 192
+  gamma_exact_spec: 4
+  seed_base: 6304
+  variants: [clean, supplied]         # clean: repetition_penalty=1.0 (true temperature-1 law); supplied: replicates the staff script (Qwen default repetition_penalty 1.1)
+
+validate:
+  toy_sequences: 100000
+  toy_alpha: 0.01
+
+costs:
+  ctx_lens: [64, 256, 512]
+  reps: 20
+  warmup: 5

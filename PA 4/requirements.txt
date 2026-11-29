@@ -1,0 +1,10 @@
+# use the course venv; pins required by the manual for KV-cache editing (Task 2C)
+transformers==4.57.1
+huggingface_hub==0.36.2
+torch
+datasets
+numpy
+scipy
+pandas
+matplotlib
+pyyaml

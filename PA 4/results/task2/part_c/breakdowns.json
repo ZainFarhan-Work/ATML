@@ -1,0 +1,280 @@
+{
+  "target_tokens": [
+    {
+      "target_tokens": 2048,
+      "fp16": 1.0,
+      "sink_recent": 0.333,
+      "qa_evict": 0.978,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "fp16": 1.0,
+      "sink_recent": 0.333,
+      "qa_evict": 0.989,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    }
+  ],
+  "position": [
+    {
+      "position": "end",
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "position": "middle",
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 0.95,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "position": "start",
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    }
+  ],
+  "distractors": [
+    {
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 0.333,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 0.333,
+      "qa_evict": 0.983,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 0.333,
+      "qa_evict": 0.967,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    }
+  ],
+  "cell_target_position_distractors": [
+    {
+      "target_tokens": 2048,
+      "position": "end",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "end",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "end",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "middle",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "middle",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 0.9,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "middle",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 0.9,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "start",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "start",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 2048,
+      "position": "start",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "end",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "end",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "end",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 1.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "middle",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "middle",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "middle",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 0.9,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "start",
+      "distractors": 0,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "start",
+      "distractors": 2,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    },
+    {
+      "target_tokens": 4096,
+      "position": "start",
+      "distractors": 8,
+      "fp16": 1.0,
+      "sink_recent": 0.0,
+      "qa_evict": 1.0,
+      "int4_token": 0.0,
+      "int4_channel": 1.0,
+      "hybrid": 1.0
+    }
+  ]
+}

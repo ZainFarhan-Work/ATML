@@ -1,0 +1,93 @@
+{
+  "env": {
+    "python": "3.14.10",
+    "torch": "2.14.0+cu130",
+    "transformers": "4.57.1",
+    "cuda": "13.0",
+    "platform": "Linux-7.3.5-2-cachyos-x86_64-with-glibc2.44",
+    "huggingface_hub": "0.36.2",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device_total_mem_gb": 5.69
+  },
+  "geom": {
+    "n_layers": 28,
+    "n_kv_heads": 2,
+    "head_dim": 128
+  },
+  "checks": [
+    {
+      "id": "KV-2048-start-0-00",
+      "n_ctx": 2633,
+      "n_total": 2667,
+      "split_vs_direct_max_abs_logit": 0.103515625,
+      "split_vs_direct_argmax_agree": 0.9705882668495178,
+      "kl_direct_split_max": 0.0005569597706198692,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "26836",
+      "hf": "26836"
+    },
+    {
+      "id": "KV-2048-start-0-01",
+      "n_ctx": 2641,
+      "n_total": 2675,
+      "split_vs_direct_max_abs_logit": 0.110595703125,
+      "split_vs_direct_argmax_agree": 1.0,
+      "kl_direct_split_max": 0.000762362964451313,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "19180",
+      "hf": "19180"
+    },
+    {
+      "id": "KV-2048-start-0-02",
+      "n_ctx": 2641,
+      "n_total": 2675,
+      "split_vs_direct_max_abs_logit": 0.11328125,
+      "split_vs_direct_argmax_agree": 1.0,
+      "kl_direct_split_max": 0.00011441030073910952,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "24040",
+      "hf": "24040"
+    },
+    {
+      "id": "KV-4096-start-0-00",
+      "n_ctx": 5217,
+      "n_total": 5251,
+      "split_vs_direct_max_abs_logit": 0.12109375,
+      "split_vs_direct_argmax_agree": 1.0,
+      "kl_direct_split_max": 0.002024782821536064,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "45142",
+      "hf": "45142"
+    },
+    {
+      "id": "KV-4096-start-0-01",
+      "n_ctx": 5227,
+      "n_total": 5261,
+      "split_vs_direct_max_abs_logit": 0.1181640625,
+      "split_vs_direct_argmax_agree": 0.9705882668495178,
+      "kl_direct_split_max": 0.0003773344215005636,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "38333",
+      "hf": "38333"
+    },
+    {
+      "id": "KV-4096-start-0-02",
+      "n_ctx": 5224,
+      "n_total": 5258,
+      "split_vs_direct_max_abs_logit": 0.0908203125,
+      "split_vs_direct_argmax_agree": 1.0,
+      "kl_direct_split_max": 0.00017461273819208145,
+      "all_logits_finite": true,
+      "full_cache_generate_equals_hf_generate": true,
+      "ours": "37392",
+      "hf": "37392"
+    }
+  ],
+  "edit_identity_max_abs_logit": 0.0,
+  "rope_absolute_vs_reindexed_logit_gap": 3.033203125
+}

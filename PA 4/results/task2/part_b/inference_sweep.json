@@ -1,0 +1,395 @@
+{
+  "env": {
+    "python": "3.14.10",
+    "torch": "2.14.0+cu130",
+    "transformers": "4.57.1",
+    "cuda": "13.0",
+    "platform": "Linux-7.3.5-2-cachyos-x86_64-with-glibc2.44",
+    "huggingface_hub": "0.36.2",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device_total_mem_gb": 5.69
+  },
+  "records": [
+    {
+      "op": "dense_sdpa_causal",
+      "T": 256,
+      "note": "no mask (is_causal flag); fused backend if available",
+      "status": "ok",
+      "ms": 0.05819730067742057,
+      "ms_std": 0.0015891341886223255,
+      "peak_alloc_mb": 0.2509765625
+    },
+    {
+      "op": "dense_masked_sdpa",
+      "T": 256,
+      "note": "MATERIALISES a TxT bool mask",
+      "status": "ok",
+      "ms": 0.08488580060657114,
+      "ms_std": 0.0022479063625326767,
+      "peak_alloc_mb": 0.5634765625
+    },
+    {
+      "op": "window_masked_sdpa",
+      "T": 256,
+      "note": "MATERIALISES [H,T,T] bool mask; dense score computation",
+      "status": "ok",
+      "ms": 0.07832939954823814,
+      "ms_std": 0.002019559658341483,
+      "peak_alloc_mb": 1.3134765625
+    },
+    {
+      "op": "window_banded",
+      "T": 256,
+      "note": "no TxT tensor; 2W keys per query (exact)",
+      "status": "ok",
+      "ms": 0.18470809918653686,
+      "ms_std": 0.01304787875319618,
+      "peak_alloc_mb": 2.15771484375
+    },
+    {
+      "op": "dilated_masked_sdpa",
+      "T": 256,
+      "note": "MATERIALISES [H,T,T] bool mask (2 local + 2 dilated heads)",
+      "status": "ok",
+      "ms": 0.07764580041111913,
+      "ms_std": 0.0012623327947018364,
+      "peak_alloc_mb": 1.5009765625
+    },
+    {
+      "op": "hybrid2_masked",
+      "T": 256,
+      "note": "2 window heads (mask) + 2 linear heads (parallel TxT form)",
+      "status": "ok",
+      "ms": 0.20428509997145738,
+      "ms_std": 0.028800451908716485,
+      "peak_alloc_mb": 10.5625
+    },
+    {
+      "op": "linear_parallel",
+      "T": 256,
+      "note": "MATERIALISES TxT scores (quadratic form of linear attention)",
+      "status": "ok",
+      "ms": 0.09389649858349003,
+      "ms_std": 0.004653058854913773,
+      "peak_alloc_mb": 4.5
+    },
+    {
+      "op": "linear_recurrent",
+      "T": 256,
+      "note": "MATERIALISES [B,H,T,dk,dv] prefix states (cumsum)",
+      "status": "ok",
+      "ms": 0.13628650012833532,
+      "ms_std": 0.001697652143032891,
+      "peak_alloc_mb": 16.5
+    },
+    {
+      "op": "linear_chunked",
+      "T": 256,
+      "note": "O(T) memory: chunk=64 intra-chunk TxT + carried state",
+      "status": "ok",
+      "ms": 0.5921855998167302,
+      "ms_std": 0.02329940193630447,
+      "peak_alloc_mb": 1.2216796875
+    },
+    {
+      "op": "dense_sdpa_causal",
+      "T": 1024,
+      "note": "no mask (is_causal flag); fused backend if available",
+      "status": "ok",
+      "ms": 0.3425040002184687,
+      "ms_std": 0.008991783990328205,
+      "peak_alloc_mb": 1.0009765625
+    },
+    {
+      "op": "dense_masked_sdpa",
+      "T": 1024,
+      "note": "MATERIALISES a TxT bool mask",
+      "status": "ok",
+      "ms": 0.6236442000954412,
+      "ms_std": 0.0012513474021810717,
+      "peak_alloc_mb": 6.0009765625
+    },
+    {
+      "op": "window_masked_sdpa",
+      "T": 1024,
+      "note": "MATERIALISES [H,T,T] bool mask; dense score computation",
+      "status": "ok",
+      "ms": 0.6546420001541264,
+      "ms_std": 0.0028943145240627874,
+      "peak_alloc_mb": 20.015625
+    },
+    {
+      "op": "window_banded",
+      "T": 1024,
+      "note": "no TxT tensor; 2W keys per query (exact)",
+      "status": "ok",
+      "ms": 0.24333660112461075,
+      "ms_std": 0.010613402412681478,
+      "peak_alloc_mb": 8.25146484375
+    },
+    {
+      "op": "dilated_masked_sdpa",
+      "T": 1024,
+      "note": "MATERIALISES [H,T,T] bool mask (2 local + 2 dilated heads)",
+      "status": "ok",
+      "ms": 0.6912283006386133,
+      "ms_std": 0.0021496374046419847,
+      "peak_alloc_mb": 21.0009765625
+    },
+    {
+      "op": "hybrid2_masked",
+      "T": 1024,
+      "note": "2 window heads (mask) + 2 linear heads (parallel TxT form)",
+      "status": "ok",
+      "ms": 0.808556999618304,
+      "ms_std": 0.003384260940392772,
+      "peak_alloc_mb": 34.5
+    },
+    {
+      "op": "linear_parallel",
+      "T": 1024,
+      "note": "MATERIALISES TxT scores (quadratic form of linear attention)",
+      "status": "ok",
+      "ms": 0.9972617001039907,
+      "ms_std": 0.007285323015635995,
+      "peak_alloc_mb": 66.0
+    },
+    {
+      "op": "linear_recurrent",
+      "T": 1024,
+      "note": "MATERIALISES [B,H,T,dk,dv] prefix states (cumsum)",
+      "status": "ok",
+      "ms": 1.1144187003083061,
+      "ms_std": 0.0121141856778357,
+      "peak_alloc_mb": 66.0
+    },
+    {
+      "op": "linear_chunked",
+      "T": 1024,
+      "note": "O(T) memory: chunk=64 intra-chunk TxT + carried state",
+      "status": "ok",
+      "ms": 2.2606415001064306,
+      "ms_std": 0.3038801015830281,
+      "peak_alloc_mb": 4.2216796875
+    },
+    {
+      "op": "dense_sdpa_causal",
+      "T": 4096,
+      "note": "no mask (is_causal flag); fused backend if available",
+      "status": "ok",
+      "ms": 4.052238599979319,
+      "ms_std": 0.03503179100640774,
+      "peak_alloc_mb": 4.0009765625
+    },
+    {
+      "op": "dense_masked_sdpa",
+      "T": 4096,
+      "note": "MATERIALISES a TxT bool mask",
+      "status": "ok",
+      "ms": 9.149099199930788,
+      "ms_std": 0.0074774741654178726,
+      "peak_alloc_mb": 84.0009765625
+    },
+    {
+      "op": "window_masked_sdpa",
+      "T": 4096,
+      "note": "MATERIALISES [H,T,T] bool mask; dense score computation",
+      "status": "ok",
+      "ms": 10.329686399927596,
+      "ms_std": 0.015471502104733702,
+      "peak_alloc_mb": 320.0625
+    },
+    {
+      "op": "window_banded",
+      "T": 4096,
+      "note": "no TxT tensor; 2W keys per query (exact)",
+      "status": "ok",
+      "ms": 0.5787481004517758,
+      "ms_std": 0.03999060698787363,
+      "peak_alloc_mb": 32.62646484375
+    },
+    {
+      "op": "dilated_masked_sdpa",
+      "T": 4096,
+      "note": "MATERIALISES [H,T,T] bool mask (2 local + 2 dilated heads)",
+      "status": "ok",
+      "ms": 10.312976398927276,
+      "ms_std": 0.018927420064589976,
+      "peak_alloc_mb": 324.0009765625
+    },
+    {
+      "op": "hybrid2_masked",
+      "T": 4096,
+      "note": "2 window heads (mask) + 2 linear heads (parallel TxT form)",
+      "status": "ok",
+      "ms": 12.657270599447656,
+      "ms_std": 0.02977882849237461,
+      "peak_alloc_mb": 534.0
+    },
+    {
+      "op": "linear_parallel",
+      "T": 4096,
+      "note": "MATERIALISES TxT scores (quadratic form of linear attention)",
+      "status": "ok",
+      "ms": 14.439637500254321,
+      "ms_std": 0.04054189186873686,
+      "peak_alloc_mb": 1032.0
+    },
+    {
+      "op": "linear_recurrent",
+      "T": 4096,
+      "note": "MATERIALISES [B,H,T,dk,dv] prefix states (cumsum)",
+      "status": "ok",
+      "ms": 4.596697298984509,
+      "ms_std": 0.003115753551108672,
+      "peak_alloc_mb": 264.0
+    },
+    {
+      "op": "linear_chunked",
+      "T": 4096,
+      "note": "O(T) memory: chunk=64 intra-chunk TxT + carried state",
+      "status": "ok",
+      "ms": 8.203679300277145,
+      "ms_std": 0.07036205546980515,
+      "peak_alloc_mb": 16.2216796875
+    },
+    {
+      "op": "dense_sdpa_causal",
+      "T": 8192,
+      "note": "no mask (is_causal flag); fused backend if available",
+      "status": "ok",
+      "ms": 15.339623000545544,
+      "ms_std": 0.03917935170011198,
+      "peak_alloc_mb": 8.0009765625
+    },
+    {
+      "op": "dense_masked_sdpa",
+      "T": 8192,
+      "note": "MATERIALISES a TxT bool mask",
+      "status": "ok",
+      "ms": 36.60558070005209,
+      "ms_std": 0.010879044788341539,
+      "peak_alloc_mb": 328.0009765625
+    },
+    {
+      "op": "window_masked_sdpa",
+      "T": 8192,
+      "note": "MATERIALISES [H,T,T] bool mask; dense score computation",
+      "status": "ok",
+      "ms": 41.19236429978628,
+      "ms_std": 0.07478667589839,
+      "peak_alloc_mb": 1280.125
+    },
+    {
+      "op": "window_banded",
+      "T": 8192,
+      "note": "no TxT tensor; 2W keys per query (exact)",
+      "status": "ok",
+      "ms": 1.396762799777207,
+      "ms_std": 0.006491834084359073,
+      "peak_alloc_mb": 65.12646484375
+    },
+    {
+      "op": "dilated_masked_sdpa",
+      "T": 8192,
+      "note": "MATERIALISES [H,T,T] bool mask (2 local + 2 dilated heads)",
+      "status": "ok",
+      "ms": 41.14023910042306,
+      "ms_std": 0.019069756920547517,
+      "peak_alloc_mb": 1288.0009765625
+    },
+    {
+      "op": "hybrid2_masked",
+      "T": 8192,
+      "note": "2 window heads (mask) + 2 linear heads (parallel TxT form)",
+      "status": "ok",
+      "ms": 49.53207489961642,
+      "ms_std": 0.04744791669657553,
+      "peak_alloc_mb": 2124.0
+    },
+    {
+      "op": "linear_parallel",
+      "T": 8192,
+      "note": "MATERIALISES TxT scores (quadratic form of linear attention)",
+      "status": "ok",
+      "ms": 57.28123709959618,
+      "ms_std": 0.03405262116982964,
+      "peak_alloc_mb": 4112.0
+    },
+    {
+      "op": "linear_recurrent",
+      "T": 8192,
+      "note": "MATERIALISES [B,H,T,dk,dv] prefix states (cumsum)",
+      "status": "ok",
+      "ms": 10.08124400068482,
+      "ms_std": 1.2788421094757576,
+      "peak_alloc_mb": 528.0
+    },
+    {
+      "op": "linear_chunked",
+      "T": 8192,
+      "note": "O(T) memory: chunk=64 intra-chunk TxT + carried state",
+      "status": "ok",
+      "ms": 16.31850489975477,
+      "ms_std": 0.07511655509517895,
+      "peak_alloc_mb": 32.2216796875
+    }
+  ],
+  "theory_T256": {
+    "dense": {
+      "mean_keys_per_query_per_head": 128.5,
+      "attention_pairs_per_layer": 131584.0,
+      "state_bytes_fp32": 262144,
+      "state_bytes_local_fp16_linear_fp32": 131072
+    },
+    "window": {
+      "mean_keys_per_query_per_head": 56.125,
+      "attention_pairs_per_layer": 57472.0,
+      "state_bytes_fp32": 65536,
+      "state_bytes_local_fp16_linear_fp32": 32768
+    },
+    "dilated": {
+      "mean_keys_per_query_per_head": 44.3125,
+      "attention_pairs_per_layer": 45376.0,
+      "state_bytes_fp32": 65536,
+      "state_bytes_local_fp16_linear_fp32": 32768
+    },
+    "linear": {
+      "mean_keys_per_query_per_head": 0.0,
+      "attention_pairs_per_layer": 0.0,
+      "state_bytes_fp32": 16896,
+      "state_bytes_local_fp16_linear_fp32": 16896
+    },
+    "hybrid1": {
+      "mean_keys_per_query_per_head": 14.03125,
+      "attention_pairs_per_layer": 14368.0,
+      "state_bytes_fp32": 29056,
+      "state_bytes_local_fp16_linear_fp32": 20864
+    },
+    "hybrid2": {
+      "mean_keys_per_query_per_head": 28.0625,
+      "attention_pairs_per_layer": 28736.0,
+      "state_bytes_fp32": 41216,
+      "state_bytes_local_fp16_linear_fp32": 24832
+    },
+    "hybrid3": {
+      "mean_keys_per_query_per_head": 42.09375,
+      "attention_pairs_per_layer": 43104.0,
+      "state_bytes_fp32": 53376,
+      "state_bytes_local_fp16_linear_fp32": 28800
+    }
+  },
+  "config": {
+    "lengths": [
+      256,
+      1024,
+      4096,
+      8192
+    ],
+    "B": 2,
+    "H": 4,
+    "dh": 32,
+    "reps": 10,
+    "warmup": 3
+  }
+}

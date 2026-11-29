@@ -1,0 +1,13 @@
+# large / generated
+cached/
+checkpoints/
+.smoke/
+__pycache__/
+*.pyc
+outputs/
+kaggle/bundle/*
+kaggle/import_from_kaggle/*
+!kaggle/bundle/.gitkeep
+!kaggle/import_from_kaggle/.gitkeep
+# supplied course data repo (has its own .git); keep it out of this repo, submit selections via splits/
+atml-pa4-datasets/

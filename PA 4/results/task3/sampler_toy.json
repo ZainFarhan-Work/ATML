@@ -1,0 +1,1204 @@
+{
+  "correct_gamma1": {
+    "N": 100000,
+    "gamma": 1,
+    "residual": "positive",
+    "chi2": 28.74089450193947,
+    "df": 26,
+    "p_value": 0.32299585411511905,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 21498,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.21498
+      },
+      {
+        "seq": "001",
+        "observed": 9073,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.09073
+      },
+      {
+        "seq": "002",
+        "observed": 5410,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.0541
+      },
+      {
+        "seq": "010",
+        "observed": 3010,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.0301
+      },
+      {
+        "seq": "011",
+        "observed": 7547,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.07547
+      },
+      {
+        "seq": "012",
+        "observed": 4429,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04429
+      },
+      {
+        "seq": "020",
+        "observed": 3181,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03181
+      },
+      {
+        "seq": "021",
+        "observed": 1300,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.013
+      },
+      {
+        "seq": "022",
+        "observed": 4549,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04549
+      },
+      {
+        "seq": "100",
+        "observed": 2941,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.02941
+      },
+      {
+        "seq": "101",
+        "observed": 1206,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.01206
+      },
+      {
+        "seq": "102",
+        "observed": 830,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.0083
+      },
+      {
+        "seq": "110",
+        "observed": 2571,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.02571
+      },
+      {
+        "seq": "111",
+        "observed": 6208,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.06208
+      },
+      {
+        "seq": "112",
+        "observed": 3776,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03776
+      },
+      {
+        "seq": "120",
+        "observed": 2642,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02642
+      },
+      {
+        "seq": "121",
+        "observed": 1141,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01141
+      },
+      {
+        "seq": "122",
+        "observed": 3707,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03707
+      },
+      {
+        "seq": "200",
+        "observed": 3242,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03242
+      },
+      {
+        "seq": "201",
+        "observed": 1315,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.01315
+      },
+      {
+        "seq": "202",
+        "observed": 760,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.0076
+      },
+      {
+        "seq": "210",
+        "observed": 435,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.00435
+      },
+      {
+        "seq": "211",
+        "observed": 1117,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01117
+      },
+      {
+        "seq": "212",
+        "observed": 634,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.00634
+      },
+      {
+        "seq": "220",
+        "observed": 2581,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02581
+      },
+      {
+        "seq": "221",
+        "observed": 1095,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01095
+      },
+      {
+        "seq": "222",
+        "observed": 3802,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03802
+      }
+    ]
+  },
+  "negative_control_gamma1": {
+    "N": 100000,
+    "gamma": 1,
+    "residual": "p",
+    "chi2": 17070.8555901958,
+    "df": 26,
+    "p_value": 0.0,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 10835,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.10835
+      },
+      {
+        "seq": "001",
+        "observed": 7321,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.07321
+      },
+      {
+        "seq": "002",
+        "observed": 4512,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.04512
+      },
+      {
+        "seq": "010",
+        "observed": 3153,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03153
+      },
+      {
+        "seq": "011",
+        "observed": 5685,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.05685
+      },
+      {
+        "seq": "012",
+        "observed": 4566,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04566
+      },
+      {
+        "seq": "020",
+        "observed": 2567,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.02567
+      },
+      {
+        "seq": "021",
+        "observed": 1444,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.01444
+      },
+      {
+        "seq": "022",
+        "observed": 3998,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.03998
+      },
+      {
+        "seq": "100",
+        "observed": 3583,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03583
+      },
+      {
+        "seq": "101",
+        "observed": 2389,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.02389
+      },
+      {
+        "seq": "102",
+        "observed": 1544,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.01544
+      },
+      {
+        "seq": "110",
+        "observed": 4064,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.04064
+      },
+      {
+        "seq": "111",
+        "observed": 5860,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.0586
+      },
+      {
+        "seq": "112",
+        "observed": 6046,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.06046
+      },
+      {
+        "seq": "120",
+        "observed": 3461,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.03461
+      },
+      {
+        "seq": "121",
+        "observed": 2224,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.02224
+      },
+      {
+        "seq": "122",
+        "observed": 5695,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.05695
+      },
+      {
+        "seq": "200",
+        "observed": 3285,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03285
+      },
+      {
+        "seq": "201",
+        "observed": 2351,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.02351
+      },
+      {
+        "seq": "202",
+        "observed": 1457,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.01457
+      },
+      {
+        "seq": "210",
+        "observed": 846,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.00846
+      },
+      {
+        "seq": "211",
+        "observed": 1356,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01356
+      },
+      {
+        "seq": "212",
+        "observed": 1293,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.01293
+      },
+      {
+        "seq": "220",
+        "observed": 3170,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.0317
+      },
+      {
+        "seq": "221",
+        "observed": 2106,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.02106
+      },
+      {
+        "seq": "222",
+        "observed": 5189,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.05189
+      }
+    ]
+  },
+  "correct_gamma2": {
+    "N": 100000,
+    "gamma": 2,
+    "residual": "positive",
+    "chi2": 11.536611726139906,
+    "df": 26,
+    "p_value": 0.9934954796160966,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 21514,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.21514
+      },
+      {
+        "seq": "001",
+        "observed": 8941,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.08941
+      },
+      {
+        "seq": "002",
+        "observed": 5439,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.05439
+      },
+      {
+        "seq": "010",
+        "observed": 3024,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03024
+      },
+      {
+        "seq": "011",
+        "observed": 7446,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.07446
+      },
+      {
+        "seq": "012",
+        "observed": 4555,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04555
+      },
+      {
+        "seq": "020",
+        "observed": 3192,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03192
+      },
+      {
+        "seq": "021",
+        "observed": 1420,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.0142
+      },
+      {
+        "seq": "022",
+        "observed": 4505,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04505
+      },
+      {
+        "seq": "100",
+        "observed": 3002,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03002
+      },
+      {
+        "seq": "101",
+        "observed": 1227,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.01227
+      },
+      {
+        "seq": "102",
+        "observed": 777,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.00777
+      },
+      {
+        "seq": "110",
+        "observed": 2483,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.02483
+      },
+      {
+        "seq": "111",
+        "observed": 6256,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.06256
+      },
+      {
+        "seq": "112",
+        "observed": 3772,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03772
+      },
+      {
+        "seq": "120",
+        "observed": 2616,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02616
+      },
+      {
+        "seq": "121",
+        "observed": 1124,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01124
+      },
+      {
+        "seq": "122",
+        "observed": 3748,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03748
+      },
+      {
+        "seq": "200",
+        "observed": 3129,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03129
+      },
+      {
+        "seq": "201",
+        "observed": 1296,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.01296
+      },
+      {
+        "seq": "202",
+        "observed": 780,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.0078
+      },
+      {
+        "seq": "210",
+        "observed": 460,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.0046
+      },
+      {
+        "seq": "211",
+        "observed": 1159,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01159
+      },
+      {
+        "seq": "212",
+        "observed": 649,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.00649
+      },
+      {
+        "seq": "220",
+        "observed": 2631,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02631
+      },
+      {
+        "seq": "221",
+        "observed": 1097,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01097
+      },
+      {
+        "seq": "222",
+        "observed": 3758,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03758
+      }
+    ]
+  },
+  "negative_control_gamma2": {
+    "N": 100000,
+    "gamma": 2,
+    "residual": "p",
+    "chi2": 23046.023609296688,
+    "df": 26,
+    "p_value": 0.0,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 9168,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.09168
+      },
+      {
+        "seq": "001",
+        "observed": 6309,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.06309
+      },
+      {
+        "seq": "002",
+        "observed": 3861,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.03861
+      },
+      {
+        "seq": "010",
+        "observed": 3663,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03663
+      },
+      {
+        "seq": "011",
+        "observed": 6152,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.06152
+      },
+      {
+        "seq": "012",
+        "observed": 5487,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.05487
+      },
+      {
+        "seq": "020",
+        "observed": 2801,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.02801
+      },
+      {
+        "seq": "021",
+        "observed": 1800,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.018
+      },
+      {
+        "seq": "022",
+        "observed": 4576,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04576
+      },
+      {
+        "seq": "100",
+        "observed": 4834,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.04834
+      },
+      {
+        "seq": "101",
+        "observed": 2726,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.02726
+      },
+      {
+        "seq": "102",
+        "observed": 1617,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.01617
+      },
+      {
+        "seq": "110",
+        "observed": 2930,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.0293
+      },
+      {
+        "seq": "111",
+        "observed": 4944,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.04944
+      },
+      {
+        "seq": "112",
+        "observed": 4344,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.04344
+      },
+      {
+        "seq": "120",
+        "observed": 4439,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.04439
+      },
+      {
+        "seq": "121",
+        "observed": 2462,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.02462
+      },
+      {
+        "seq": "122",
+        "observed": 6875,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.06875
+      },
+      {
+        "seq": "200",
+        "observed": 3013,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03013
+      },
+      {
+        "seq": "201",
+        "observed": 1903,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.01903
+      },
+      {
+        "seq": "202",
+        "observed": 1134,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.01134
+      },
+      {
+        "seq": "210",
+        "observed": 1051,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.01051
+      },
+      {
+        "seq": "211",
+        "observed": 1874,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01874
+      },
+      {
+        "seq": "212",
+        "observed": 1490,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.0149
+      },
+      {
+        "seq": "220",
+        "observed": 3379,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.03379
+      },
+      {
+        "seq": "221",
+        "observed": 1939,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01939
+      },
+      {
+        "seq": "222",
+        "observed": 5229,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.05229
+      }
+    ]
+  },
+  "correct_gamma3": {
+    "N": 100000,
+    "gamma": 3,
+    "residual": "positive",
+    "chi2": 8.68275799819727,
+    "df": 26,
+    "p_value": 0.9994172342746945,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 21457,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.21457
+      },
+      {
+        "seq": "001",
+        "observed": 8940,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.0894
+      },
+      {
+        "seq": "002",
+        "observed": 5516,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.05516
+      },
+      {
+        "seq": "010",
+        "observed": 2996,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.02996
+      },
+      {
+        "seq": "011",
+        "observed": 7507,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.07507
+      },
+      {
+        "seq": "012",
+        "observed": 4514,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04514
+      },
+      {
+        "seq": "020",
+        "observed": 3145,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03145
+      },
+      {
+        "seq": "021",
+        "observed": 1399,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.01399
+      },
+      {
+        "seq": "022",
+        "observed": 4510,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.0451
+      },
+      {
+        "seq": "100",
+        "observed": 3012,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03012
+      },
+      {
+        "seq": "101",
+        "observed": 1222,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.01222
+      },
+      {
+        "seq": "102",
+        "observed": 758,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.00758
+      },
+      {
+        "seq": "110",
+        "observed": 2529,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.02529
+      },
+      {
+        "seq": "111",
+        "observed": 6228,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.06228
+      },
+      {
+        "seq": "112",
+        "observed": 3779,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03779
+      },
+      {
+        "seq": "120",
+        "observed": 2649,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02649
+      },
+      {
+        "seq": "121",
+        "observed": 1116,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01116
+      },
+      {
+        "seq": "122",
+        "observed": 3778,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03778
+      },
+      {
+        "seq": "200",
+        "observed": 3141,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.03141
+      },
+      {
+        "seq": "201",
+        "observed": 1312,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.01312
+      },
+      {
+        "seq": "202",
+        "observed": 795,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.00795
+      },
+      {
+        "seq": "210",
+        "observed": 446,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.00446
+      },
+      {
+        "seq": "211",
+        "observed": 1131,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01131
+      },
+      {
+        "seq": "212",
+        "observed": 686,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.00686
+      },
+      {
+        "seq": "220",
+        "observed": 2609,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.02609
+      },
+      {
+        "seq": "221",
+        "observed": 1103,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01103
+      },
+      {
+        "seq": "222",
+        "observed": 3722,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.03722
+      }
+    ]
+  },
+  "negative_control_gamma3": {
+    "N": 100000,
+    "gamma": 3,
+    "residual": "p",
+    "chi2": 28046.186276171513,
+    "df": 26,
+    "p_value": 0.0,
+    "min_expected": 450.0000424683106,
+    "table": [
+      {
+        "seq": "000",
+        "observed": 8707,
+        "expected": 21600.002574920756,
+        "exact_prob": 0.21600002574920757,
+        "empirical_prob": 0.08707
+      },
+      {
+        "seq": "001",
+        "observed": 6743,
+        "expected": 9000.000715255752,
+        "exact_prob": 0.09000000715255752,
+        "empirical_prob": 0.06743
+      },
+      {
+        "seq": "002",
+        "observed": 4078,
+        "expected": 5400.000643730189,
+        "exact_prob": 0.05400000643730189,
+        "empirical_prob": 0.04078
+      },
+      {
+        "seq": "010",
+        "observed": 4109,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.04109
+      },
+      {
+        "seq": "011",
+        "observed": 5372,
+        "expected": 7500.000298023224,
+        "exact_prob": 0.07500000298023224,
+        "empirical_prob": 0.05372
+      },
+      {
+        "seq": "012",
+        "observed": 5929,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.05929
+      },
+      {
+        "seq": "020",
+        "observed": 2707,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.02707
+      },
+      {
+        "seq": "021",
+        "observed": 1957,
+        "expected": 1350.0001609325473,
+        "exact_prob": 0.013500001609325473,
+        "empirical_prob": 0.01957
+      },
+      {
+        "seq": "022",
+        "observed": 4587,
+        "expected": 4500.000357627876,
+        "exact_prob": 0.04500000357627876,
+        "empirical_prob": 0.04587
+      },
+      {
+        "seq": "100",
+        "observed": 3882,
+        "expected": 3000.000163912775,
+        "exact_prob": 0.03000000163912775,
+        "empirical_prob": 0.03882
+      },
+      {
+        "seq": "101",
+        "observed": 3192,
+        "expected": 1250.0000186264515,
+        "exact_prob": 0.012500000186264515,
+        "empirical_prob": 0.03192
+      },
+      {
+        "seq": "102",
+        "observed": 1908,
+        "expected": 750.0000409781937,
+        "exact_prob": 0.007500000409781937,
+        "empirical_prob": 0.01908
+      },
+      {
+        "seq": "110",
+        "observed": 3161,
+        "expected": 2500.000037252903,
+        "exact_prob": 0.02500000037252903,
+        "empirical_prob": 0.03161
+      },
+      {
+        "seq": "111",
+        "observed": 4167,
+        "expected": 6250.0,
+        "exact_prob": 0.0625,
+        "empirical_prob": 0.04167
+      },
+      {
+        "seq": "112",
+        "observed": 4767,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.04767
+      },
+      {
+        "seq": "120",
+        "observed": 4036,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.04036
+      },
+      {
+        "seq": "121",
+        "observed": 2888,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.02888
+      },
+      {
+        "seq": "122",
+        "observed": 6837,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.06837
+      },
+      {
+        "seq": "200",
+        "observed": 2653,
+        "expected": 3150.0001966953287,
+        "exact_prob": 0.03150000196695329,
+        "empirical_prob": 0.02653
+      },
+      {
+        "seq": "201",
+        "observed": 2089,
+        "expected": 1312.5000298023215,
+        "exact_prob": 0.013125000298023215,
+        "empirical_prob": 0.02089
+      },
+      {
+        "seq": "202",
+        "observed": 1244,
+        "expected": 787.5000491738322,
+        "exact_prob": 0.007875000491738322,
+        "empirical_prob": 0.01244
+      },
+      {
+        "seq": "210",
+        "observed": 1165,
+        "expected": 450.0000424683106,
+        "exact_prob": 0.004500000424683106,
+        "empirical_prob": 0.01165
+      },
+      {
+        "seq": "211",
+        "observed": 1545,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.01545
+      },
+      {
+        "seq": "212",
+        "observed": 1703,
+        "expected": 675.0000804662736,
+        "exact_prob": 0.0067500008046627365,
+        "empirical_prob": 0.01703
+      },
+      {
+        "seq": "220",
+        "observed": 3154,
+        "expected": 2625.000059604643,
+        "exact_prob": 0.02625000059604643,
+        "empirical_prob": 0.03154
+      },
+      {
+        "seq": "221",
+        "observed": 2212,
+        "expected": 1125.000089406969,
+        "exact_prob": 0.01125000089406969,
+        "empirical_prob": 0.02212
+      },
+      {
+        "seq": "222",
+        "observed": 5208,
+        "expected": 3750.000149011612,
+        "exact_prob": 0.03750000149011612,
+        "empirical_prob": 0.05208
+      }
+    ]
+  },
+  "alpha": 0.01,
+  "pass": true
+}

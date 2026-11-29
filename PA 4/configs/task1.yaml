@@ -1,0 +1,54 @@
+# Task 1 - pruning & quantization of Qwen/Qwen2.5-1.5B (base). Everything here is fixed BEFORE looking at test results.
+model_id: Qwen/Qwen2.5-1.5B
+model_revision: 8faed761d45a263340a0528343f099c05c9a4323   # from atml-pa4-datasets/data/local_source_revisions.json
+eligible: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# ---- evaluation (small batches for a 6 GB GPU) ----
+eval:
+  ppl_batch_size: 4           # windows per forward pass; logits are chunked so this is safe at 6 GB
+  hellaswag_n_full: 2000
+  hellaswag_n_diag: 512       # first 512 IDs = paired diagnostic subset for every other condition
+  hellaswag_batch_endings: 8  # candidate endings scored per forward pass
+  bootstrap_resamples: 2000
+
+# ---- calibration ----
+calib:
+  n_seqs: 128
+  batch_size: 8               # sequences per block-forward during calibration
+  gram_dtype: float32
+
+# ---- pruning ----
+prune:
+  sparsities: [0.25, 0.50, 0.75]
+  p3_targets: [0.50, 0.75]
+  s_min: 0.10
+  s_max: 0.85
+
+# ---- quantization ----
+quant:
+  bits: [8, 4, 3]
+  group_size: 128
+  scale_bytes: 2              # FP16 scale per group
+  zero_bytes: 1               # integer zero-point stored as uint8 per group
+  awq:
+    n_grid: 20                # ratios alpha in {0, 1/20, ..., 19/20}
+    search_seqs: 32           # first 32 calibration sequences are used for scale search
+    search_batch: 4
+  mixed_bits: [2, 3, 4, 8]
+
+# ---- adaptive allocation (P3 / Q3) ----
+sensitivity:
+  probe_seqs: 32              # first 32 of the 128 calibration sequences (calibration set only)
+  probe_batch: 8
+  p3_alphas: [0.0, 0.01, 0.02, 0.04, 0.08, 0.16]   # sparsity shift per e-fold of sensitivity; chosen on the 32-seq DEV set
+  q3_measures: [gram, dnll]                    # candidate sensitivity measures, chosen on the DEV set
+  probe_sparsity: 0.50
+  probe_bits: [2, 3, 4, 8]
+
+# ---- resources ----
+resources:
+  prefill_lengths: [512, 2048]
+  decode_tokens: 64
+  decode_prompt_len: 512
+  reps: 5
+  warmup: 2

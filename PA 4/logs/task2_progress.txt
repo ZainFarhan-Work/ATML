@@ -1,0 +1,21 @@
+22:38:42 START tests
+22:38:44 DONE tests
+22:38:44 START partA
+22:40:46 DONE partA
+22:40:46 START B_verify
+22:40:48 DONE B_verify
+22:40:48 START C_c1
+22:43:59 DONE C_c1
+22:43:59 START C_c5
+22:51:13 DONE C_c5
+22:51:13 START C_bench
+22:51:56 DONE C_bench
+22:51:56 START C_analyze
+22:51:57 DONE C_analyze
+22:51:57 START B_train
+23:20:33 DONE B_train
+23:20:33 START B_select
+23:22:51 DONE B_select
+23:22:51 START B_sweep
+23:22:59 DONE B_sweep
+23:22:59 ALL_FINISHED (waiting for b3_prediction.txt before b3_final + B analyze)

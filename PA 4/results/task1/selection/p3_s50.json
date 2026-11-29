@@ -1,0 +1,125 @@
+{
+  "target": 0.5,
+  "candidates": [
+    {
+      "measure": "dnll",
+      "alpha": 0.0,
+      "dev_nll": 2.837320757005546,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "dnll",
+      "alpha": 0.01,
+      "dev_nll": 2.8327863174408616,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "dnll",
+      "alpha": 0.02,
+      "dev_nll": 2.842511440209913,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "dnll",
+      "alpha": 0.04,
+      "dev_nll": 2.9210306380359627,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "dnll",
+      "alpha": 0.08,
+      "dev_nll": 3.2236167997296774,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "dnll",
+      "alpha": 0.16,
+      "dev_nll": 4.213245212681839,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "owl",
+      "alpha": 0.01,
+      "dev_nll": 2.832345675115716,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "owl",
+      "alpha": 0.02,
+      "dev_nll": 2.8295441793602274,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "owl",
+      "alpha": 0.04,
+      "dev_nll": 2.8240842725899356,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "owl",
+      "alpha": 0.08,
+      "dev_nll": 2.8251756903243392,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "owl",
+      "alpha": 0.16,
+      "dev_nll": 2.850493194072447,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "gram",
+      "alpha": 0.01,
+      "dev_nll": 2.845731940521419,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "gram",
+      "alpha": 0.02,
+      "dev_nll": 2.8586874325448055,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "gram",
+      "alpha": 0.04,
+      "dev_nll": 2.899545270169551,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "gram",
+      "alpha": 0.08,
+      "dev_nll": 3.0706067542507225,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    },
+    {
+      "measure": "gram",
+      "alpha": 0.16,
+      "dev_nll": 3.88189048543135,
+      "zeroed": 655097856,
+      "target_zeroed": 655097856
+    }
+  ],
+  "selected": {
+    "measure": "owl",
+    "alpha": 0.04,
+    "dev_nll": 2.8240842725899356,
+    "zeroed": 655097856,
+    "target_zeroed": 655097856
+  },
+  "criterion": "min mean NLL on 32-seq C4 development manifest"
+}
