@@ -25,7 +25,9 @@ def step_cost(model, ctx, n_new, reps, warmup):
     cache = DynamicCache(); model(input_ids=ids, past_key_values=cache, use_cache=True, logits_to_keep=1)
 
     def f():
-        model(input_ids=new, past_key_values=cache, use_cache=True); cache.crop(ctx)
+        model(input_ids=new, past_key_values=cache, use_cache=True)
+        for l in getattr(cache, 'layers', []):
+            l.keys = l.keys[..., :ctx, :]; l.values = l.values[..., :ctx, :]
     return _time(f, reps, warmup)
 
 

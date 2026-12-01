@@ -31,7 +31,15 @@ class HFAdapter:
         return out.logits[0].float()
 
     def crop(self, n):
-        self.cache.crop(n); self.n = n
+        """Truncate every layer's K/V to n tokens. Done by direct slicing so it does not depend on the transformers version's DynamicCache.crop() semantics."""
+        if n < self.n:
+            c = self.cache
+            if hasattr(c, "layers"):
+                for l in c.layers:
+                    l.keys = l.keys[..., :n, :]; l.values = l.values[..., :n, :]
+            else:
+                c.key_cache = [k[..., :n, :] for k in c.key_cache]; c.value_cache = [v[..., :n, :] for v in c.value_cache]
+        self.n = n
 
 
 class ToyAdapter:

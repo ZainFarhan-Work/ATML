@@ -1,0 +1,7 @@
+Prediction (written before b3_final / any test evaluation; based only on seed-6304 development results):
+The hybrid intervention (2 softmax sliding-window heads, W=64, + 2 ELU+1 linear heads, same parameter count, state bytes matched to the all-linear comparator)
+will NOT meaningfully improve K=16 mixed-regime test accuracy. I expect 5-9% mean accuracy over the 3 seeds, i.e. statistically indistinguishable from the
+all-linear baseline (~6-7%) and from random choice among K=16 (6.25%), and far below dense attention (~100%).
+Reasoning: the 4,500-update dev runs of all three candidates (1, 2, 3 local heads) ended at 6.3-6.7%, the window-only model at K=16 stayed at ~4%, and the linear model's
+fixed-size state cannot hold 16 key-value pairs; local heads only help queries whose key lies within 64 positions ("near"), which is a minority of K=16 mixed queries, so the
+far-query accuracy should stay at chance and the near-query accuracy should improve at most slightly. Any gain, if present, should come from near queries only.

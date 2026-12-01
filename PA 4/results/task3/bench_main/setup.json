@@ -1,0 +1,65 @@
+{
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.1",
+    "cuda": "13.0",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "huggingface_hub": "0.36.2",
+    "device": "Tesla T4",
+    "device_total_mem_gb": 14.56
+  },
+  "target_weights_gb": 2.875391960144043,
+  "draft_weights_gb": {
+    "orig": 0.9202077388763428,
+    "off_policy_s6304": 0.9202077388763428,
+    "off_policy_s6305": 0.9202077388763428,
+    "on_policy_s6304": 0.9202077388763428,
+    "on_policy_s6305": 0.9202077388763428
+  },
+  "conditions": [
+    [
+      "orig",
+      2
+    ],
+    [
+      "orig",
+      4
+    ],
+    [
+      "off_policy_s6304",
+      2
+    ],
+    [
+      "off_policy_s6304",
+      4
+    ],
+    [
+      "off_policy_s6305",
+      2
+    ],
+    [
+      "off_policy_s6305",
+      4
+    ],
+    [
+      "on_policy_s6304",
+      2
+    ],
+    [
+      "on_policy_s6304",
+      4
+    ],
+    [
+      "on_policy_s6305",
+      2
+    ],
+    [
+      "on_policy_s6305",
+      4
+    ]
+  ],
+  "n_prompts": 120,
+  "reps": 2,
+  "speed_max_new": 64
+}

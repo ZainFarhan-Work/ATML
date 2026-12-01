@@ -1,0 +1,11 @@
+{
+  "name": "on_policy_s6304",
+  "merge_seconds": 0.8173440959999425,
+  "save_seconds": 0.7356856570004311,
+  "max_abs_logit_diff": 0.13671875,
+  "mean_kl_unmerged_to_merged": 3.145793266412511e-05,
+  "mean_argmax_agreement": 0.9999999850988388,
+  "n_prompts": 8,
+  "merged_path": "/kaggle/working/out/checkpoints/task3/merged/on_policy_s6304",
+  "note": "merge in FP32, stored FP16 (rounding is the only source of difference)"
+}

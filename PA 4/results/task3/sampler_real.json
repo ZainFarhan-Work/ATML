@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "gamma": 1,
+      "finish": "eos",
+      "n_tokens": 2,
+      "last_token_is_eos": true,
+      "text": "May<|im_end|>"
+    },
+    {
+      "gamma": 1,
+      "cap": 7,
+      "n_tokens": 7,
+      "truncation_exact": true
+    },
+    {
+      "gamma": 2,
+      "finish": "eos",
+      "n_tokens": 2,
+      "last_token_is_eos": true,
+      "text": "May<|im_end|>"
+    },
+    {
+      "gamma": 2,
+      "cap": 7,
+      "n_tokens": 7,
+      "truncation_exact": true
+    },
+    {
+      "gamma": 4,
+      "finish": "eos",
+      "n_tokens": 2,
+      "last_token_is_eos": true,
+      "text": "May<|im_end|>"
+    },
+    {
+      "gamma": 4,
+      "cap": 7,
+      "n_tokens": 7,
+      "truncation_exact": true
+    }
+  ],
+  "split_prefill_max_abs_logit_diff": 0.375,
+  "rollback_cache_consistency_max_abs_logit_diff": 0.0390625,
+  "self_draft": {
+    "accepted_over_proposed": 1.0,
+    "full_rounds": true,
+    "n_tokens": 20,
+    "rounds": 5
+  },
+  "pass": true
+}

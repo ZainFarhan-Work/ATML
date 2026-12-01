@@ -1,0 +1,10 @@
+{
+  "n_checked": 20,
+  "vocab_target": 151665,
+  "vocab_draft": 151665,
+  "eos_ids": [
+    151645,
+    151643
+  ],
+  "identical": true
+}

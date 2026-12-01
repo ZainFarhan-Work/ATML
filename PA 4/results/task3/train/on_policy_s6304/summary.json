@@ -1,0 +1,26 @@
+{
+  "name": "on_policy_s6304",
+  "method": "on_policy",
+  "seed": 6304,
+  "scored_tokens": {
+    "math": 30000,
+    "short": 10000
+  },
+  "updates": 138,
+  "skipped_overflow_updates": 0,
+  "presentations": {
+    "math": 164,
+    "short": 650
+  },
+  "trainable_params": 1081344,
+  "student_params_frozen_backbone": 495114112,
+  "seconds": {
+    "teacher_scoring_s": 42.60547089900206,
+    "student_rollout_s": 1911.7889688769958,
+    "student_fwd_bwd_s": 105.73363041200764,
+    "optimizer_s": 1.0440484220005146
+  },
+  "total_seconds": 2061.490829516,
+  "peak_alloc_gb": 4.873124122619629,
+  "note": "student_rollout_s is 0 for off-policy; teacher pool generation cost is in teacher_pool_cost.json"
+}
